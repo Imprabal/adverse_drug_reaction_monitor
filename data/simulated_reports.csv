@@ -1,0 +1,1494 @@
+created_at,brand_name,generic_name,dose,age,gender,location,symptom,severity
+2026-10-25 23:13:51,Thyronorm,levothyroxine,50 mcg,40,Female,Kolkata,palpitations,Mild
+2026-09-26 09:07:51,Crocin,paracetamol,500 mg,22,Female,Mumbai,rash,Moderate
+2026-11-01 19:42:51,Pan 40,pantoprazole,40 mg,39,Male,Kolkata,headache,Moderate
+2026-10-04 02:42:51,Atorva,atorvastatin,10 mg,36,Male,Patna,myalgia,Mild
+2026-09-22 01:01:51,Amlong,amlodipine,5 mg,27,Female,Bengaluru,palpitations,Moderate
+2026-10-25 10:09:51,Augmentin,amoxicillin,625 mg,50,Female,Kolkata,nausea,Mild
+2026-09-06 08:53:51,Dolo 650,paracetamol,650 mg,28,Male,Chennai,nausea,Moderate
+2026-11-29 19:09:51,Glycomet,metformin,500 mg,14,Female,Bengaluru,diarrhoea,Mild
+2026-11-28 18:27:51,Amlong,amlodipine,5 mg,53,Female,Chennai,fatigue,Mild
+2026-10-16 18:27:51,Augmentin,amoxicillin,625 mg,35,Female,Kolkata,rash,Mild
+2026-10-25 13:21:51,Montair,montelukast,10 mg,55,Female,Delhi,fatigue,Mild
+2026-11-30 00:41:51,Glycomet,metformin,500 mg,47,Female,Lucknow,alopecia,Mild
+2026-10-07 00:33:51,Montair,montelukast,10 mg,45,Male,Jaipur,diarrhoea,Mild
+2026-11-13 07:47:51,Ciplox,ciprofloxacin,500 mg,53,Male,Delhi,headache,Mild
+2026-10-30 13:51:51,Ciplox,ciprofloxacin,500 mg,37,Male,Mumbai,dizziness,Moderate
+2026-09-22 06:10:51,Augmentin,amoxicillin,625 mg,41,Female,Chennai,rash,Mild
+2026-10-05 02:56:51,Cetzine,cetirizine,10 mg,30,Male,Jaipur,fatigue,Mild
+2026-10-21 14:57:51,Amlong,amlodipine,5 mg,71,Male,Bengaluru,fatigue,Moderate
+2026-11-21 05:06:51,Glycomet,metformin,500 mg,55,Female,Jaipur,alopecia,Severe
+2026-11-16 09:31:51,Dolo 650,paracetamol,650 mg,47,Male,Delhi,nausea,Mild
+2026-12-03 11:14:51,Crocin,paracetamol,500 mg,36,Female,Lucknow,rash,Moderate
+2026-09-22 05:33:51,Azithral,azithromycin,500 mg,62,Male,Kolkata,vomiting,Moderate
+2026-11-14 12:37:51,Montair,montelukast,10 mg,22,Male,Mumbai,palpitations,Mild
+2026-11-01 15:13:51,Voveran,diclofenac,50 mg,21,Female,Bengaluru,rash,Mild
+2026-10-12 01:12:51,Pan 40,pantoprazole,40 mg,50,Male,Delhi,dizziness,Moderate
+2026-10-09 03:37:51,Ciplox,ciprofloxacin,500 mg,16,Male,Bengaluru,dizziness,Severe
+2026-10-17 22:53:51,Cetzine,cetirizine,10 mg,35,Male,Delhi,dizziness,Moderate
+2026-09-10 22:06:51,Montair,montelukast,10 mg,48,Male,Mumbai,diarrhoea,Mild
+2026-11-04 07:19:51,Voveran,diclofenac,50 mg,57,Male,Chennai,rash,Severe
+2026-10-07 17:06:51,Crocin,paracetamol,500 mg,44,Female,Mumbai,nausea,Mild
+2026-10-20 02:36:51,Dolo 650,paracetamol,650 mg,48,Male,Lucknow,nausea,Severe
+2026-09-25 22:19:51,Dolo 650,paracetamol,650 mg,86,Male,Chennai,rash,Mild
+2026-10-18 15:34:51,Thyronorm,levothyroxine,50 mcg,56,Male,Mumbai,palpitations,Moderate
+2026-10-23 08:53:51,Crocin,paracetamol,500 mg,29,Female,Mumbai,abdominal pain,Mild
+2026-11-14 16:18:51,Atorva,atorvastatin,10 mg,48,Female,Patna,fatigue,Mild
+2026-09-09 10:17:51,Brufen,ibuprofen,400 mg,57,Male,Chennai,vomiting,Moderate
+2026-09-07 17:58:51,Azithral,azithromycin,500 mg,29,Female,Kolkata,rash,Moderate
+2026-09-21 02:17:51,Glycomet,metformin,500 mg,29,Female,Lucknow,fatigue,Mild
+2026-11-30 17:12:51,Voveran,diclofenac,50 mg,5,Female,Mumbai,headache,Mild
+2026-11-23 12:57:51,Ciplox,ciprofloxacin,500 mg,22,Female,Chennai,nausea,Severe
+2026-10-23 09:42:51,Ciplox,ciprofloxacin,500 mg,51,Male,Jaipur,headache,Moderate
+2026-10-05 09:24:51,Thyronorm,levothyroxine,50 mcg,41,Male,Delhi,headache,Mild
+2026-11-15 19:51:51,Amlong,amlodipine,5 mg,51,Male,Kolkata,headache,Mild
+2026-10-07 17:42:51,Voveran,diclofenac,50 mg,49,Female,Kolkata,headache,Mild
+2026-11-10 11:22:51,Telma,telmisartan,40 mg,34,Male,Kolkata,abdominal pain,Mild
+2026-10-14 12:22:51,Thyronorm,levothyroxine,50 mcg,61,Male,Bengaluru,headache,Mild
+2026-11-19 20:41:51,Montair,montelukast,10 mg,18,Female,Mumbai,palpitations,Moderate
+2026-10-12 05:04:51,Montair,montelukast,10 mg,33,Male,Mumbai,abdominal pain,Moderate
+2026-09-22 01:01:51,Amlong,amlodipine,5 mg,27,Female,Bengaluru,oedema peripheral,Moderate
+2026-10-05 02:56:51,Cetzine,cetirizine,10 mg,30,Male,Jaipur,somnolence,Mild
+2026-10-02 04:02:51,Crocin,paracetamol,500 mg,47,Male,Kolkata,headache,Mild
+2026-11-23 02:50:51,Brufen,ibuprofen,400 mg,34,Female,Patna,dizziness,Moderate
+2026-10-24 18:05:51,Ecosprin,aspirin,75 mg,45,Male,Delhi,abdominal pain,Severe
+2026-09-23 04:30:51,Dolo 650,paracetamol,650 mg,46,Male,Bengaluru,vomiting,Mild
+2026-09-16 15:05:51,Crocin,paracetamol,500 mg,33,Male,Mumbai,vomiting,Mild
+2026-09-30 13:59:51,Augmentin,amoxicillin,625 mg,77,Female,Delhi,rash,Mild
+2026-12-02 22:17:51,Brufen,ibuprofen,400 mg,18,Female,Delhi,vomiting,Mild
+2026-11-01 23:50:51,Amlong,amlodipine,5 mg,58,Female,Jaipur,dizziness,Moderate
+2026-11-02 13:12:51,Voveran,diclofenac,50 mg,20,Male,Mumbai,rash,Mild
+2026-11-13 22:43:51,Montair,montelukast,10 mg,29,Male,Mumbai,palpitations,Severe
+2026-09-23 03:53:51,Glycomet,metformin,500 mg,11,Male,Lucknow,nausea,Mild
+2026-11-05 04:13:51,Thyronorm,levothyroxine,50 mcg,25,Male,Jaipur,weight decreased,Moderate
+2026-11-29 16:07:51,Cetzine,cetirizine,10 mg,42,Female,Jaipur,fatigue,Mild
+2026-09-26 12:50:51,Atorva,atorvastatin,10 mg,68,Female,Mumbai,fatigue,Moderate
+2026-10-28 03:17:51,Ciplox,ciprofloxacin,500 mg,25,Male,Lucknow,diarrhoea,Mild
+2026-10-03 11:34:51,Thyronorm,levothyroxine,50 mcg,33,Male,Bengaluru,abdominal pain,Mild
+2026-10-11 20:17:51,Azithral,azithromycin,500 mg,37,Female,Chennai,vomiting,Mild
+2026-09-08 11:53:51,Azithral,azithromycin,500 mg,42,Male,Delhi,rash,Mild
+2026-10-16 05:48:51,Ecosprin,aspirin,75 mg,28,Female,Lucknow,rash,Moderate
+2026-10-17 00:09:51,Glycomet,metformin,500 mg,64,Female,Patna,rash,Moderate
+2026-10-11 03:46:51,Ciplox,ciprofloxacin,500 mg,53,Male,Delhi,headache,Mild
+2026-11-02 14:43:51,Glycomet,metformin,500 mg,47,Male,Mumbai,fatigue,Mild
+2026-09-24 15:07:51,Voveran,diclofenac,50 mg,50,Male,Jaipur,rash,Moderate
+2026-11-04 11:43:51,Voveran,diclofenac,50 mg,35,Male,Delhi,dizziness,Mild
+2026-10-28 11:17:51,Ciplox,ciprofloxacin,500 mg,40,Male,Lucknow,headache,Moderate
+2026-11-09 19:30:51,Thyronorm,levothyroxine,50 mcg,47,Female,Lucknow,insomnia,Severe
+2026-09-09 14:33:51,Cetzine,cetirizine,10 mg,56,Male,Kolkata,headache,Moderate
+2026-11-01 19:42:51,Pan 40,pantoprazole,40 mg,39,Male,Kolkata,nausea,Moderate
+2026-09-08 03:24:51,Brufen,ibuprofen,400 mg,39,Male,Delhi,headache,Mild
+2026-11-17 07:38:51,Crocin,paracetamol,500 mg,54,Male,Jaipur,vomiting,Moderate
+2026-11-21 22:07:51,Thyronorm,levothyroxine,50 mcg,49,Female,Jaipur,headache,Mild
+2026-12-04 19:44:51,Glycomet,metformin,500 mg,65,Male,Delhi,alopecia,Mild
+2026-11-13 15:15:51,Augmentin,amoxicillin,625 mg,22,Female,Delhi,pruritus,Mild
+2026-10-26 16:44:51,Telma,telmisartan,40 mg,46,Female,Kolkata,rash,Mild
+2026-09-19 11:57:51,Ecosprin,aspirin,75 mg,37,Female,Chennai,rash,Moderate
+2026-10-05 19:32:51,Dolo 650,paracetamol,650 mg,47,Male,Lucknow,nausea,Mild
+2026-11-01 15:24:51,Cetzine,cetirizine,10 mg,60,Male,Jaipur,dry mouth,Mild
+2026-10-28 05:49:51,Voveran,diclofenac,50 mg,36,Male,Chennai,dizziness,Moderate
+2026-09-05 11:49:51,Cetzine,cetirizine,10 mg,59,Male,Mumbai,dry mouth,Moderate
+2026-10-04 07:09:51,Glycomet,metformin,500 mg,39,Male,Jaipur,vomiting,Moderate
+2026-10-09 05:56:51,Glycomet,metformin,500 mg,63,Female,Kolkata,vomiting,Mild
+2026-10-02 12:52:51,Montair,montelukast,10 mg,67,Male,Jaipur,diarrhoea,Mild
+2026-09-24 07:11:51,Crocin,paracetamol,500 mg,34,Male,Kolkata,headache,Moderate
+2026-09-08 06:28:51,Telma,telmisartan,40 mg,25,Female,Lucknow,dizziness,Mild
+2026-10-10 21:35:51,Telma,telmisartan,40 mg,34,Male,Bengaluru,abdominal pain,Mild
+2026-09-23 16:37:51,Montair,montelukast,10 mg,90,Female,Bengaluru,diarrhoea,Moderate
+2026-10-19 08:39:51,Azithral,azithromycin,500 mg,56,Female,Mumbai,nausea,Moderate
+2026-11-28 07:31:51,Brufen,ibuprofen,400 mg,48,Female,Mumbai,abdominal pain,Mild
+2026-09-08 06:36:51,Glycomet,metformin,500 mg,46,Female,Chennai,vomiting,Mild
+2026-10-26 21:22:51,Atorva,atorvastatin,10 mg,25,Female,Mumbai,nausea,Moderate
+2026-10-29 06:43:51,Atorva,atorvastatin,10 mg,17,Female,Chennai,nausea,Mild
+2026-09-14 12:17:51,Cetzine,cetirizine,10 mg,39,Male,Mumbai,headache,Mild
+2026-09-23 22:49:51,Montair,montelukast,10 mg,39,Female,Jaipur,rash,Mild
+2026-12-02 01:41:51,Voveran,diclofenac,50 mg,52,Female,Lucknow,nausea,Mild
+2026-10-16 14:57:51,Glycomet,metformin,500 mg,59,Male,Bengaluru,fatigue,Moderate
+2026-11-14 04:01:51,Ecosprin,aspirin,75 mg,44,Male,Bengaluru,nausea,Moderate
+2026-09-21 19:06:51,Augmentin,amoxicillin,625 mg,36,Female,Delhi,diarrhoea,Moderate
+2026-09-19 08:11:51,Azithral,azithromycin,500 mg,33,Male,Bengaluru,vomiting,Mild
+2026-12-04 19:26:51,Ciplox,ciprofloxacin,500 mg,25,Female,Delhi,diarrhoea,Mild
+2026-10-28 13:09:51,Augmentin,amoxicillin,625 mg,50,Male,Patna,nausea,Severe
+2026-11-12 18:58:51,Telma,telmisartan,40 mg,53,Female,Delhi,diarrhoea,Moderate
+2026-10-24 08:06:51,Voveran,diclofenac,50 mg,18,Male,Chennai,nausea,Mild
+2026-09-25 15:22:51,Crocin,paracetamol,500 mg,58,Male,Bengaluru,nausea,Mild
+2026-10-06 14:29:51,Thyronorm,levothyroxine,50 mcg,51,Female,Lucknow,fatigue,Moderate
+2026-09-07 09:45:51,Augmentin,amoxicillin,625 mg,49,Male,Mumbai,vomiting,Mild
+2026-09-24 01:47:51,Montair,montelukast,10 mg,30,Male,Mumbai,diarrhoea,Mild
+2026-11-08 13:32:51,Dolo 650,paracetamol,650 mg,63,Male,Chennai,vomiting,Moderate
+2026-11-07 21:48:51,Montair,montelukast,10 mg,8,Male,Mumbai,headache,Mild
+2026-10-29 10:15:51,Ciplox,ciprofloxacin,500 mg,27,Female,Kolkata,rash,Mild
+2026-09-17 18:53:51,Ciplox,ciprofloxacin,500 mg,22,Male,Chennai,dizziness,Mild
+2026-12-02 20:14:51,Telma,telmisartan,40 mg,47,Female,Patna,cough,Moderate
+2026-09-05 21:47:51,Cetzine,cetirizine,10 mg,72,Male,Kolkata,headache,Severe
+2026-09-24 01:12:51,Ciplox,ciprofloxacin,500 mg,16,Female,Bengaluru,fatigue,Mild
+2026-10-13 09:52:51,Dolo 650,paracetamol,650 mg,66,Male,Jaipur,pruritus,Severe
+2026-09-13 10:43:51,Atorva,atorvastatin,10 mg,21,Male,Chennai,myalgia,Mild
+2026-11-30 18:54:51,Telma,telmisartan,40 mg,43,Male,Lucknow,cough,Moderate
+2026-10-09 01:41:51,Azithral,azithromycin,500 mg,49,Male,Chennai,abdominal pain,Mild
+2026-09-28 00:54:51,Telma,telmisartan,40 mg,45,Male,Mumbai,abdominal pain,Mild
+2026-09-12 14:01:51,Crocin,paracetamol,500 mg,41,Male,Chennai,headache,Mild
+2026-10-06 15:32:51,Montair,montelukast,10 mg,25,Male,Jaipur,headache,Moderate
+2026-11-29 19:58:51,Pan 40,pantoprazole,40 mg,61,Female,Patna,diarrhoea,Mild
+2026-11-22 13:03:51,Amlong,amlodipine,5 mg,44,Male,Kolkata,headache,Mild
+2026-10-22 17:45:51,Amlong,amlodipine,5 mg,37,Female,Patna,oedema peripheral,Mild
+2026-11-09 04:21:51,Glycomet,metformin,500 mg,63,Female,Lucknow,alopecia,Mild
+2026-10-24 12:26:51,Ecosprin,aspirin,75 mg,49,Male,Patna,dizziness,Severe
+2026-10-03 16:47:51,Augmentin,amoxicillin,625 mg,26,Female,Lucknow,pruritus,Mild
+2026-09-13 08:59:51,Montair,montelukast,10 mg,46,Male,Jaipur,fatigue,Moderate
+2026-11-28 11:17:51,Augmentin,amoxicillin,625 mg,26,Male,Lucknow,headache,Mild
+2026-11-15 17:43:51,Atorva,atorvastatin,10 mg,34,Female,Bengaluru,nausea,Severe
+2026-10-11 10:08:51,Telma,telmisartan,40 mg,35,Male,Patna,diarrhoea,Mild
+2026-09-24 07:11:51,Crocin,paracetamol,500 mg,34,Male,Kolkata,nausea,Moderate
+2026-10-07 04:56:51,Cetzine,cetirizine,10 mg,34,Male,Lucknow,dry mouth,Mild
+2026-11-12 18:38:51,Glycomet,metformin,500 mg,48,Female,Bengaluru,alopecia,Mild
+2026-10-17 13:17:51,Atorva,atorvastatin,10 mg,65,Female,Chennai,nausea,Mild
+2026-10-05 11:48:51,Telma,telmisartan,40 mg,21,Female,Lucknow,dizziness,Mild
+2026-09-22 00:00:51,Crocin,paracetamol,500 mg,19,Female,Lucknow,abdominal pain,Moderate
+2026-11-09 09:09:51,Telma,telmisartan,40 mg,41,Female,Patna,cough,Mild
+2026-10-25 10:09:51,Augmentin,amoxicillin,625 mg,50,Female,Kolkata,vomiting,Mild
+2026-09-19 03:40:51,Voveran,diclofenac,50 mg,24,Female,Lucknow,abdominal pain,Mild
+2026-09-15 04:45:51,Azithral,azithromycin,500 mg,62,Female,Lucknow,rash,Mild
+2026-09-26 07:53:51,Thyronorm,levothyroxine,50 mcg,37,Female,Chennai,abdominal pain,Severe
+2026-10-14 12:22:51,Thyronorm,levothyroxine,50 mcg,61,Male,Bengaluru,insomnia,Mild
+2026-10-24 01:35:51,Ecosprin,aspirin,75 mg,22,Male,Bengaluru,dizziness,Mild
+2026-09-25 15:22:51,Crocin,paracetamol,500 mg,58,Male,Bengaluru,rash,Mild
+2026-09-22 05:10:51,Thyronorm,levothyroxine,50 mcg,37,Female,Delhi,headache,Moderate
+2026-09-21 16:14:51,Azithral,azithromycin,500 mg,31,Female,Bengaluru,vomiting,Mild
+2026-09-19 19:08:51,Telma,telmisartan,40 mg,30,Male,Lucknow,dizziness,Mild
+2026-10-26 08:05:51,Voveran,diclofenac,50 mg,41,Female,Delhi,rash,Moderate
+2026-11-06 13:58:51,Atorva,atorvastatin,10 mg,63,Female,Patna,myalgia,Severe
+2026-10-03 20:44:51,Azithral,azithromycin,500 mg,51,Female,Chennai,abdominal pain,Mild
+2026-09-20 11:04:51,Ecosprin,aspirin,75 mg,5,Male,Patna,vomiting,Mild
+2026-10-09 21:30:51,Brufen,ibuprofen,400 mg,25,Male,Lucknow,headache,Moderate
+2026-09-16 13:48:51,Dolo 650,paracetamol,650 mg,60,Female,Kolkata,vomiting,Moderate
+2026-10-07 01:13:51,Augmentin,amoxicillin,625 mg,54,Female,Chennai,headache,Mild
+2026-10-29 10:15:51,Ciplox,ciprofloxacin,500 mg,27,Female,Kolkata,dizziness,Mild
+2026-10-16 05:33:51,Cetzine,cetirizine,10 mg,29,Female,Jaipur,fatigue,Mild
+2026-10-20 07:24:51,Pan 40,pantoprazole,40 mg,61,Male,Kolkata,diarrhoea,Mild
+2026-10-16 09:21:51,Montair,montelukast,10 mg,17,Female,Delhi,headache,Moderate
+2026-11-29 02:39:51,Dolo 650,paracetamol,650 mg,64,Female,Bengaluru,vomiting,Mild
+2026-11-01 15:13:51,Voveran,diclofenac,50 mg,21,Female,Bengaluru,nausea,Mild
+2026-10-04 02:42:51,Atorva,atorvastatin,10 mg,36,Male,Patna,fatigue,Mild
+2026-10-20 17:14:51,Crocin,paracetamol,500 mg,63,Male,Lucknow,nausea,Mild
+2026-09-15 04:45:51,Azithral,azithromycin,500 mg,62,Female,Lucknow,dizziness,Mild
+2026-12-02 04:26:51,Telma,telmisartan,40 mg,48,Male,Patna,cough,Severe
+2026-10-13 02:29:51,Cetzine,cetirizine,10 mg,54,Female,Bengaluru,headache,Moderate
+2026-11-16 03:01:51,Atorva,atorvastatin,10 mg,50,Male,Patna,nausea,Mild
+2026-10-12 15:15:51,Thyronorm,levothyroxine,50 mcg,12,Male,Lucknow,nausea,Mild
+2026-12-01 09:54:51,Montair,montelukast,10 mg,28,Female,Mumbai,headache,Severe
+2026-09-20 12:30:51,Pan 40,pantoprazole,40 mg,12,Male,Jaipur,dizziness,Moderate
+2026-09-18 04:55:51,Brufen,ibuprofen,400 mg,56,Male,Jaipur,dizziness,Mild
+2026-10-26 21:22:51,Atorva,atorvastatin,10 mg,25,Female,Mumbai,abdominal pain,Moderate
+2026-09-06 09:21:51,Atorva,atorvastatin,10 mg,53,Male,Patna,nausea,Severe
+2026-10-19 07:34:51,Cetzine,cetirizine,10 mg,71,Male,Chennai,fatigue,Mild
+2026-10-15 10:09:51,Pan 40,pantoprazole,40 mg,43,Male,Bengaluru,nausea,Mild
+2026-11-14 14:57:51,Montair,montelukast,10 mg,60,Male,Jaipur,headache,Mild
+2026-09-20 13:52:51,Glycomet,metformin,500 mg,61,Female,Patna,abdominal pain,Mild
+2026-10-25 13:21:51,Montair,montelukast,10 mg,55,Female,Delhi,dizziness,Mild
+2026-11-29 19:58:51,Pan 40,pantoprazole,40 mg,61,Female,Patna,dizziness,Mild
+2026-10-17 12:45:51,Thyronorm,levothyroxine,50 mcg,61,Male,Patna,insomnia,Mild
+2026-11-06 07:32:51,Montair,montelukast,10 mg,25,Male,Delhi,diarrhoea,Moderate
+2026-11-19 22:57:51,Montair,montelukast,10 mg,18,Male,Mumbai,palpitations,Mild
+2026-09-22 23:13:51,Azithral,azithromycin,500 mg,59,Male,Chennai,abdominal pain,Mild
+2026-10-27 11:21:51,Amlong,amlodipine,5 mg,37,Female,Kolkata,oedema peripheral,Mild
+2026-10-02 17:44:51,Augmentin,amoxicillin,625 mg,36,Male,Chennai,diarrhoea,Mild
+2026-11-30 15:24:51,Thyronorm,levothyroxine,50 mcg,16,Male,Kolkata,headache,Moderate
+2026-10-31 21:39:51,Dolo 650,paracetamol,650 mg,55,Male,Kolkata,rash,Mild
+2026-10-29 18:09:51,Ciplox,ciprofloxacin,500 mg,36,Male,Jaipur,headache,Moderate
+2026-09-12 08:36:51,Crocin,paracetamol,500 mg,44,Male,Bengaluru,nausea,Severe
+2026-10-10 21:35:51,Telma,telmisartan,40 mg,34,Male,Bengaluru,diarrhoea,Mild
+2026-09-09 21:57:51,Pan 40,pantoprazole,40 mg,37,Male,Mumbai,nausea,Severe
+2026-10-01 08:10:51,Amlong,amlodipine,5 mg,37,Male,Kolkata,dizziness,Severe
+2026-11-14 22:56:51,Voveran,diclofenac,50 mg,43,Female,Delhi,abdominal pain,Severe
+2026-09-26 22:39:51,Augmentin,amoxicillin,625 mg,39,Female,Delhi,nausea,Mild
+2026-11-10 16:32:51,Telma,telmisartan,40 mg,67,Female,Lucknow,cough,Mild
+2026-09-15 04:45:51,Azithral,azithromycin,500 mg,62,Female,Lucknow,nausea,Mild
+2026-11-15 04:59:51,Amlong,amlodipine,5 mg,48,Female,Patna,headache,Mild
+2026-11-11 21:18:51,Montair,montelukast,10 mg,18,Male,Mumbai,palpitations,Moderate
+2026-11-11 01:53:51,Crocin,paracetamol,500 mg,57,Male,Delhi,rash,Moderate
+2026-11-06 00:14:51,Dolo 650,paracetamol,650 mg,78,Female,Bengaluru,rash,Mild
+2026-10-19 13:09:51,Cetzine,cetirizine,10 mg,24,Male,Kolkata,dizziness,Mild
+2026-09-21 04:51:51,Ciplox,ciprofloxacin,500 mg,48,Male,Patna,insomnia,Mild
+2026-10-22 00:07:51,Ciplox,ciprofloxacin,500 mg,57,Female,Delhi,rash,Moderate
+2026-11-16 20:48:51,Glycomet,metformin,500 mg,40,Female,Kolkata,nausea,Mild
+2026-09-25 00:13:51,Augmentin,amoxicillin,625 mg,62,Male,Bengaluru,pruritus,Mild
+2026-09-20 01:45:51,Augmentin,amoxicillin,625 mg,56,Female,Mumbai,vomiting,Mild
+2026-09-14 00:53:51,Ciplox,ciprofloxacin,500 mg,49,Male,Mumbai,headache,Mild
+2026-11-12 19:38:51,Thyronorm,levothyroxine,50 mcg,78,Male,Delhi,weight decreased,Mild
+2026-11-05 15:59:51,Voveran,diclofenac,50 mg,71,Female,Patna,abdominal pain,Mild
+2026-10-12 23:40:51,Ecosprin,aspirin,75 mg,44,Female,Chennai,abdominal pain,Mild
+2026-10-20 23:12:51,Voveran,diclofenac,50 mg,25,Male,Delhi,dizziness,Mild
+2026-09-25 00:13:51,Augmentin,amoxicillin,625 mg,62,Male,Bengaluru,vomiting,Mild
+2026-12-04 03:51:51,Augmentin,amoxicillin,625 mg,19,Male,Patna,diarrhoea,Moderate
+2026-10-27 14:26:51,Cetzine,cetirizine,10 mg,35,Male,Patna,somnolence,Moderate
+2026-11-25 23:16:51,Brufen,ibuprofen,400 mg,45,Male,Bengaluru,dizziness,Moderate
+2026-10-18 12:15:51,Telma,telmisartan,40 mg,8,Male,Patna,diarrhoea,Mild
+2026-11-29 21:18:51,Montair,montelukast,10 mg,34,Female,Delhi,palpitations,Mild
+2026-11-24 10:57:51,Thyronorm,levothyroxine,50 mcg,32,Male,Chennai,insomnia,Mild
+2026-10-23 15:04:51,Cetzine,cetirizine,10 mg,37,Female,Jaipur,rash,Mild
+2026-10-16 13:22:51,Augmentin,amoxicillin,625 mg,43,Female,Bengaluru,fatigue,Moderate
+2026-09-24 11:56:51,Dolo 650,paracetamol,650 mg,31,Male,Delhi,rash,Moderate
+2026-09-29 20:03:51,Glycomet,metformin,500 mg,26,Male,Kolkata,abdominal pain,Moderate
+2026-10-10 00:19:51,Azithral,azithromycin,500 mg,22,Male,Chennai,abdominal pain,Moderate
+2026-09-12 18:39:51,Telma,telmisartan,40 mg,49,Female,Chennai,fatigue,Severe
+2026-11-07 21:51:51,Telma,telmisartan,40 mg,52,Male,Chennai,diarrhoea,Mild
+2026-11-20 10:55:51,Pan 40,pantoprazole,40 mg,7,Female,Bengaluru,nausea,Mild
+2026-11-02 22:22:51,Ciplox,ciprofloxacin,500 mg,32,Male,Delhi,dizziness,Severe
+2026-09-18 11:55:51,Montair,montelukast,10 mg,52,Female,Kolkata,abdominal pain,Moderate
+2026-10-07 20:23:51,Montair,montelukast,10 mg,42,Male,Jaipur,abdominal pain,Mild
+2026-09-17 07:33:51,Brufen,ibuprofen,400 mg,24,Female,Patna,vomiting,Mild
+2026-10-29 13:31:51,Telma,telmisartan,40 mg,24,Male,Delhi,diarrhoea,Mild
+2026-11-06 08:12:51,Voveran,diclofenac,50 mg,47,Male,Lucknow,headache,Mild
+2026-12-01 17:03:51,Thyronorm,levothyroxine,50 mcg,13,Male,Mumbai,fatigue,Mild
+2026-11-26 12:09:51,Ecosprin,aspirin,75 mg,55,Male,Delhi,dizziness,Mild
+2026-11-23 13:31:51,Amlong,amlodipine,5 mg,37,Male,Chennai,fatigue,Mild
+2026-11-28 14:33:51,Ciplox,ciprofloxacin,500 mg,45,Female,Jaipur,dizziness,Mild
+2026-10-28 13:09:51,Augmentin,amoxicillin,625 mg,50,Male,Patna,diarrhoea,Severe
+2026-09-24 13:14:51,Glycomet,metformin,500 mg,50,Female,Delhi,abdominal pain,Mild
+2026-09-16 00:28:51,Amlong,amlodipine,5 mg,48,Female,Patna,dizziness,Mild
+2026-11-22 16:02:51,Ciplox,ciprofloxacin,500 mg,46,Female,Jaipur,rash,Mild
+2026-11-20 06:11:51,Brufen,ibuprofen,400 mg,43,Female,Lucknow,abdominal pain,Moderate
+2026-11-21 17:19:51,Crocin,paracetamol,500 mg,29,Male,Delhi,nausea,Mild
+2026-10-19 07:34:51,Cetzine,cetirizine,10 mg,71,Male,Chennai,headache,Mild
+2026-09-20 22:49:51,Augmentin,amoxicillin,625 mg,48,Female,Patna,vomiting,Moderate
+2026-10-26 02:23:51,Amlong,amlodipine,5 mg,32,Female,Mumbai,oedema peripheral,Mild
+2026-09-16 08:41:51,Thyronorm,levothyroxine,50 mcg,52,Male,Jaipur,rash,Moderate
+2026-10-30 07:16:51,Thyronorm,levothyroxine,50 mcg,30,Male,Lucknow,palpitations,Mild
+2026-11-23 05:22:51,Amlong,amlodipine,5 mg,53,Female,Jaipur,palpitations,Mild
+2026-11-04 11:43:51,Voveran,diclofenac,50 mg,35,Male,Delhi,rash,Mild
+2026-10-18 12:15:51,Telma,telmisartan,40 mg,8,Male,Patna,fatigue,Mild
+2026-10-25 12:41:51,Azithral,azithromycin,500 mg,46,Female,Delhi,rash,Severe
+2026-11-21 07:27:51,Voveran,diclofenac,50 mg,29,Female,Jaipur,rash,Moderate
+2026-11-15 06:28:51,Ecosprin,aspirin,75 mg,64,Male,Chennai,nausea,Mild
+2026-11-01 15:24:51,Cetzine,cetirizine,10 mg,60,Male,Jaipur,rash,Mild
+2026-11-13 19:11:51,Telma,telmisartan,40 mg,48,Male,Lucknow,cough,Severe
+2026-11-28 00:41:51,Ecosprin,aspirin,75 mg,18,Male,Kolkata,nausea,Severe
+2026-10-16 05:20:51,Amlong,amlodipine,5 mg,38,Male,Jaipur,oedema peripheral,Mild
+2026-11-20 15:51:51,Telma,telmisartan,40 mg,11,Female,Delhi,fatigue,Mild
+2026-11-13 12:43:51,Glycomet,metformin,500 mg,5,Female,Delhi,nausea,Moderate
+2026-11-27 05:52:51,Glycomet,metformin,500 mg,47,Female,Patna,alopecia,Moderate
+2026-10-04 05:35:51,Azithral,azithromycin,500 mg,35,Male,Patna,dizziness,Mild
+2026-09-18 04:55:51,Brufen,ibuprofen,400 mg,56,Male,Jaipur,headache,Mild
+2026-10-28 05:49:51,Voveran,diclofenac,50 mg,36,Male,Chennai,headache,Moderate
+2026-11-11 17:32:51,Atorva,atorvastatin,10 mg,33,Female,Lucknow,fatigue,Mild
+2026-09-11 03:30:51,Augmentin,amoxicillin,625 mg,28,Female,Chennai,diarrhoea,Mild
+2026-11-16 02:08:51,Dolo 650,paracetamol,650 mg,35,Male,Bengaluru,pruritus,Mild
+2026-11-06 12:14:51,Brufen,ibuprofen,400 mg,43,Male,Chennai,headache,Mild
+2026-09-07 18:00:51,Azithral,azithromycin,500 mg,24,Female,Bengaluru,fatigue,Mild
+2026-12-04 17:07:51,Dolo 650,paracetamol,650 mg,5,Female,Bengaluru,pruritus,Mild
+2026-09-27 08:30:51,Dolo 650,paracetamol,650 mg,60,Female,Delhi,vomiting,Moderate
+2026-10-13 22:16:51,Pan 40,pantoprazole,40 mg,44,Male,Bengaluru,dizziness,Mild
+2026-10-22 14:07:51,Telma,telmisartan,40 mg,42,Male,Lucknow,dizziness,Moderate
+2026-11-14 11:44:51,Azithral,azithromycin,500 mg,38,Female,Delhi,rash,Mild
+2026-10-16 10:27:51,Glycomet,metformin,500 mg,62,Male,Mumbai,nausea,Mild
+2026-12-01 17:03:51,Thyronorm,levothyroxine,50 mcg,13,Male,Mumbai,insomnia,Mild
+2026-11-30 02:59:51,Amlong,amlodipine,5 mg,35,Female,Bengaluru,oedema peripheral,Severe
+2026-10-03 16:38:51,Ecosprin,aspirin,75 mg,68,Female,Lucknow,rash,Moderate
+2026-09-25 01:12:51,Voveran,diclofenac,50 mg,36,Female,Kolkata,nausea,Moderate
+2026-11-04 18:01:51,Amlong,amlodipine,5 mg,50,Female,Lucknow,dizziness,Mild
+2026-11-25 15:16:51,Telma,telmisartan,40 mg,47,Male,Patna,cough,Mild
+2026-09-08 06:28:51,Telma,telmisartan,40 mg,25,Female,Lucknow,fatigue,Mild
+2026-10-04 12:31:51,Voveran,diclofenac,50 mg,50,Female,Jaipur,headache,Mild
+2026-10-26 22:40:51,Ciplox,ciprofloxacin,500 mg,12,Male,Mumbai,fatigue,Mild
+2026-11-07 21:51:51,Telma,telmisartan,40 mg,52,Male,Chennai,headache,Mild
+2026-09-09 10:23:51,Atorva,atorvastatin,10 mg,51,Male,Lucknow,nausea,Moderate
+2026-12-02 17:14:51,Glycomet,metformin,500 mg,59,Female,Jaipur,alopecia,Mild
+2026-11-21 15:10:51,Crocin,paracetamol,500 mg,44,Male,Delhi,rash,Mild
+2026-09-08 09:57:51,Glycomet,metformin,500 mg,64,Male,Kolkata,fatigue,Moderate
+2026-10-17 13:17:51,Atorva,atorvastatin,10 mg,65,Female,Chennai,myalgia,Mild
+2026-11-07 18:24:51,Amlong,amlodipine,5 mg,35,Female,Kolkata,headache,Mild
+2026-10-06 19:15:51,Cetzine,cetirizine,10 mg,47,Female,Chennai,dizziness,Mild
+2026-11-30 15:24:51,Thyronorm,levothyroxine,50 mcg,16,Male,Kolkata,palpitations,Moderate
+2026-09-27 22:27:51,Telma,telmisartan,40 mg,63,Male,Jaipur,dizziness,Mild
+2026-09-05 22:00:51,Ciplox,ciprofloxacin,500 mg,48,Male,Bengaluru,nausea,Mild
+2026-09-20 10:33:51,Cetzine,cetirizine,10 mg,63,Female,Delhi,somnolence,Mild
+2026-10-13 08:36:51,Ciplox,ciprofloxacin,500 mg,49,Female,Delhi,diarrhoea,Severe
+2026-10-19 07:41:51,Brufen,ibuprofen,400 mg,55,Male,Jaipur,abdominal pain,Mild
+2026-09-19 20:47:51,Telma,telmisartan,40 mg,30,Male,Delhi,fatigue,Moderate
+2026-10-18 02:15:51,Dolo 650,paracetamol,650 mg,49,Male,Lucknow,rash,Mild
+2026-09-21 04:51:51,Ciplox,ciprofloxacin,500 mg,48,Male,Patna,nausea,Mild
+2026-10-03 16:55:51,Atorva,atorvastatin,10 mg,39,Female,Chennai,rash,Mild
+2026-10-05 23:04:51,Augmentin,amoxicillin,625 mg,25,Female,Delhi,pruritus,Mild
+2026-09-06 08:53:51,Dolo 650,paracetamol,650 mg,28,Male,Chennai,rash,Moderate
+2026-11-02 00:59:51,Dolo 650,paracetamol,650 mg,23,Female,Kolkata,nausea,Severe
+2026-11-24 16:39:51,Glycomet,metformin,500 mg,49,Female,Delhi,alopecia,Moderate
+2026-11-15 00:53:51,Telma,telmisartan,40 mg,47,Female,Jaipur,fatigue,Mild
+2026-11-21 23:12:51,Glycomet,metformin,500 mg,50,Male,Mumbai,alopecia,Mild
+2026-10-06 11:40:51,Cetzine,cetirizine,10 mg,41,Female,Delhi,dry mouth,Mild
+2026-09-27 08:30:51,Dolo 650,paracetamol,650 mg,60,Female,Delhi,rash,Moderate
+2026-11-03 22:18:51,Ciplox,ciprofloxacin,500 mg,26,Female,Jaipur,nausea,Mild
+2026-12-01 16:25:51,Montair,montelukast,10 mg,22,Male,Delhi,palpitations,Mild
+2026-11-18 15:49:51,Cetzine,cetirizine,10 mg,71,Female,Delhi,headache,Moderate
+2026-10-01 13:15:51,Thyronorm,levothyroxine,50 mcg,35,Female,Kolkata,headache,Moderate
+2026-09-13 18:03:51,Telma,telmisartan,40 mg,38,Male,Patna,headache,Moderate
+2026-10-09 19:24:51,Montair,montelukast,10 mg,50,Male,Mumbai,rash,Mild
+2026-10-09 15:06:51,Crocin,paracetamol,500 mg,16,Male,Delhi,pruritus,Mild
+2026-10-09 03:37:51,Ciplox,ciprofloxacin,500 mg,16,Male,Bengaluru,nausea,Severe
+2026-11-17 07:38:51,Crocin,paracetamol,500 mg,54,Male,Jaipur,rash,Moderate
+2026-11-13 14:20:51,Montair,montelukast,10 mg,20,Female,Delhi,palpitations,Severe
+2026-09-25 15:24:51,Augmentin,amoxicillin,625 mg,65,Female,Lucknow,nausea,Moderate
+2026-12-03 17:26:51,Voveran,diclofenac,50 mg,61,Male,Chennai,abdominal pain,Severe
+2026-11-08 08:39:51,Amlong,amlodipine,5 mg,17,Male,Patna,dizziness,Moderate
+2026-10-20 19:36:51,Ecosprin,aspirin,75 mg,46,Male,Jaipur,abdominal pain,Moderate
+2026-10-29 14:00:51,Dolo 650,paracetamol,650 mg,34,Female,Lucknow,rash,Moderate
+2026-10-14 20:36:51,Augmentin,amoxicillin,625 mg,75,Male,Mumbai,nausea,Mild
+2026-12-02 09:58:51,Crocin,paracetamol,500 mg,71,Female,Jaipur,nausea,Moderate
+2026-09-07 09:45:51,Augmentin,amoxicillin,625 mg,49,Male,Mumbai,rash,Mild
+2026-09-15 06:03:51,Brufen,ibuprofen,400 mg,19,Male,Delhi,headache,Mild
+2026-09-13 01:48:51,Azithral,azithromycin,500 mg,34,Female,Mumbai,abdominal pain,Mild
+2026-12-02 16:04:51,Brufen,ibuprofen,400 mg,33,Female,Jaipur,vomiting,Mild
+2026-11-14 05:44:51,Telma,telmisartan,40 mg,58,Male,Patna,cough,Moderate
+2026-10-10 00:19:51,Azithral,azithromycin,500 mg,22,Male,Chennai,nausea,Moderate
+2026-11-13 10:03:51,Thyronorm,levothyroxine,50 mcg,24,Male,Chennai,headache,Severe
+2026-10-04 13:06:51,Cetzine,cetirizine,10 mg,21,Male,Delhi,headache,Moderate
+2026-10-29 08:15:51,Cetzine,cetirizine,10 mg,12,Male,Jaipur,dry mouth,Moderate
+2026-11-01 15:13:51,Voveran,diclofenac,50 mg,21,Female,Bengaluru,abdominal pain,Mild
+2026-09-14 02:09:51,Montair,montelukast,10 mg,18,Male,Patna,fatigue,Mild
+2026-11-02 00:59:51,Dolo 650,paracetamol,650 mg,23,Female,Kolkata,abdominal pain,Severe
+2026-12-04 03:51:51,Augmentin,amoxicillin,625 mg,19,Male,Patna,nausea,Moderate
+2026-11-11 08:48:51,Voveran,diclofenac,50 mg,40,Female,Mumbai,rash,Mild
+2026-11-15 23:41:51,Brufen,ibuprofen,400 mg,31,Female,Lucknow,abdominal pain,Mild
+2026-09-29 11:59:51,Montair,montelukast,10 mg,70,Female,Bengaluru,diarrhoea,Mild
+2026-11-10 05:03:51,Glycomet,metformin,500 mg,64,Male,Mumbai,fatigue,Mild
+2026-09-14 03:06:51,Brufen,ibuprofen,400 mg,29,Male,Jaipur,vomiting,Severe
+2026-10-03 20:44:51,Azithral,azithromycin,500 mg,51,Female,Chennai,vomiting,Mild
+2026-11-30 11:12:51,Brufen,ibuprofen,400 mg,53,Male,Lucknow,dizziness,Mild
+2026-10-31 00:24:51,Amlong,amlodipine,5 mg,21,Male,Patna,headache,Mild
+2026-09-30 13:33:51,Amlong,amlodipine,5 mg,44,Male,Delhi,dizziness,Moderate
+2026-09-19 20:35:51,Thyronorm,levothyroxine,50 mcg,36,Female,Jaipur,fatigue,Moderate
+2026-11-12 23:31:51,Glycomet,metformin,500 mg,58,Female,Mumbai,alopecia,Moderate
+2026-10-27 02:03:51,Voveran,diclofenac,50 mg,5,Female,Jaipur,nausea,Mild
+2026-10-24 21:20:51,Ciplox,ciprofloxacin,500 mg,52,Female,Kolkata,dizziness,Moderate
+2026-10-11 01:39:51,Glycomet,metformin,500 mg,61,Female,Jaipur,vomiting,Mild
+2026-10-01 05:40:51,Dolo 650,paracetamol,650 mg,51,Male,Patna,abdominal pain,Mild
+2026-09-24 05:21:51,Augmentin,amoxicillin,625 mg,5,Male,Lucknow,fatigue,Mild
+2026-11-10 06:09:51,Telma,telmisartan,40 mg,48,Male,Lucknow,cough,Severe
+2026-11-12 12:25:51,Augmentin,amoxicillin,625 mg,32,Female,Lucknow,vomiting,Mild
+2026-10-20 15:42:51,Atorva,atorvastatin,10 mg,53,Female,Mumbai,abdominal pain,Moderate
+2026-11-05 15:59:51,Voveran,diclofenac,50 mg,71,Female,Patna,dizziness,Mild
+2026-11-04 14:43:51,Ecosprin,aspirin,75 mg,41,Male,Chennai,nausea,Severe
+2026-11-03 21:24:51,Telma,telmisartan,40 mg,31,Male,Lucknow,headache,Mild
+2026-09-15 15:55:51,Cetzine,cetirizine,10 mg,32,Female,Delhi,fatigue,Mild
+2026-11-29 05:04:51,Augmentin,amoxicillin,625 mg,30,Male,Lucknow,fatigue,Moderate
+2026-09-21 16:40:51,Glycomet,metformin,500 mg,32,Female,Delhi,abdominal pain,Moderate
+2026-11-19 21:47:51,Montair,montelukast,10 mg,35,Female,Chennai,headache,Moderate
+2026-11-11 17:32:51,Atorva,atorvastatin,10 mg,33,Female,Lucknow,nausea,Mild
+2026-10-15 18:17:51,Thyronorm,levothyroxine,50 mcg,68,Female,Jaipur,fatigue,Moderate
+2026-10-28 10:03:51,Azithral,azithromycin,500 mg,25,Male,Delhi,diarrhoea,Mild
+2026-10-06 19:15:51,Cetzine,cetirizine,10 mg,47,Female,Chennai,headache,Mild
+2026-10-30 07:37:51,Telma,telmisartan,40 mg,54,Female,Delhi,diarrhoea,Moderate
+2026-10-03 05:23:51,Brufen,ibuprofen,400 mg,5,Male,Lucknow,dizziness,Mild
+2026-10-06 15:47:51,Ecosprin,aspirin,75 mg,56,Female,Lucknow,rash,Mild
+2026-10-11 00:13:51,Azithral,azithromycin,500 mg,74,Female,Mumbai,abdominal pain,Mild
+2026-11-30 18:47:51,Voveran,diclofenac,50 mg,32,Male,Jaipur,rash,Mild
+2026-10-06 15:32:51,Montair,montelukast,10 mg,25,Male,Jaipur,nausea,Moderate
+2026-11-27 02:03:51,Dolo 650,paracetamol,650 mg,49,Female,Jaipur,headache,Mild
+2026-10-20 15:39:51,Amlong,amlodipine,5 mg,25,Female,Patna,palpitations,Mild
+2026-09-21 19:06:51,Augmentin,amoxicillin,625 mg,36,Female,Delhi,pruritus,Moderate
+2026-10-11 03:46:51,Ciplox,ciprofloxacin,500 mg,53,Male,Delhi,nausea,Mild
+2026-10-10 00:19:51,Azithral,azithromycin,500 mg,22,Male,Chennai,vomiting,Moderate
+2026-11-29 05:03:51,Telma,telmisartan,40 mg,64,Female,Patna,cough,Mild
+2026-09-25 10:57:51,Voveran,diclofenac,50 mg,49,Female,Delhi,nausea,Moderate
+2026-11-15 14:29:51,Azithral,azithromycin,500 mg,52,Female,Lucknow,nausea,Severe
+2026-11-04 14:43:51,Ecosprin,aspirin,75 mg,41,Male,Chennai,vomiting,Severe
+2026-11-18 04:13:51,Crocin,paracetamol,500 mg,56,Male,Chennai,rash,Moderate
+2026-09-18 11:55:51,Montair,montelukast,10 mg,52,Female,Kolkata,nausea,Moderate
+2026-12-03 11:14:51,Crocin,paracetamol,500 mg,36,Female,Lucknow,dizziness,Moderate
+2026-11-02 13:12:51,Voveran,diclofenac,50 mg,20,Male,Mumbai,nausea,Mild
+2026-10-09 19:24:51,Montair,montelukast,10 mg,50,Male,Mumbai,abdominal pain,Mild
+2026-09-09 02:43:51,Telma,telmisartan,40 mg,63,Female,Patna,dizziness,Moderate
+2026-09-05 14:37:51,Brufen,ibuprofen,400 mg,28,Male,Jaipur,abdominal pain,Mild
+2026-09-05 11:49:51,Cetzine,cetirizine,10 mg,59,Male,Mumbai,rash,Moderate
+2026-09-15 13:46:51,Ecosprin,aspirin,75 mg,43,Male,Lucknow,nausea,Moderate
+2026-12-01 09:52:51,Montair,montelukast,10 mg,26,Male,Delhi,palpitations,Moderate
+2026-11-14 13:26:51,Telma,telmisartan,40 mg,65,Female,Patna,cough,Mild
+2026-10-24 01:20:51,Brufen,ibuprofen,400 mg,43,Male,Kolkata,vomiting,Mild
+2026-09-08 06:36:51,Glycomet,metformin,500 mg,46,Female,Chennai,fatigue,Mild
+2026-09-07 17:58:51,Azithral,azithromycin,500 mg,29,Female,Kolkata,vomiting,Moderate
+2026-10-21 21:05:51,Dolo 650,paracetamol,650 mg,14,Female,Kolkata,nausea,Mild
+2026-10-06 11:40:51,Cetzine,cetirizine,10 mg,41,Female,Delhi,somnolence,Mild
+2026-09-14 02:09:51,Montair,montelukast,10 mg,18,Male,Patna,diarrhoea,Mild
+2026-10-04 18:42:51,Brufen,ibuprofen,400 mg,31,Female,Kolkata,nausea,Mild
+2026-10-03 16:38:51,Ecosprin,aspirin,75 mg,68,Female,Lucknow,abdominal pain,Moderate
+2026-11-19 06:39:51,Thyronorm,levothyroxine,50 mcg,26,Male,Mumbai,palpitations,Severe
+2026-10-19 15:27:51,Telma,telmisartan,40 mg,38,Female,Patna,nausea,Mild
+2026-10-26 06:12:51,Glycomet,metformin,500 mg,62,Male,Delhi,nausea,Moderate
+2026-09-30 13:59:51,Augmentin,amoxicillin,625 mg,77,Female,Delhi,pruritus,Mild
+2026-11-02 13:12:51,Voveran,diclofenac,50 mg,20,Male,Mumbai,abdominal pain,Mild
+2026-10-17 00:00:51,Ecosprin,aspirin,75 mg,65,Female,Delhi,dizziness,Moderate
+2026-12-03 15:48:51,Montair,montelukast,10 mg,25,Female,Delhi,palpitations,Mild
+2026-09-15 00:29:51,Voveran,diclofenac,50 mg,41,Male,Lucknow,dizziness,Mild
+2026-12-02 17:08:51,Azithral,azithromycin,500 mg,42,Male,Kolkata,nausea,Severe
+2026-11-01 13:20:51,Thyronorm,levothyroxine,50 mcg,52,Female,Mumbai,fatigue,Mild
+2026-09-21 16:14:51,Azithral,azithromycin,500 mg,31,Female,Bengaluru,nausea,Mild
+2026-11-16 03:01:51,Atorva,atorvastatin,10 mg,50,Male,Patna,myalgia,Mild
+2026-11-29 08:47:51,Azithral,azithromycin,500 mg,47,Male,Bengaluru,abdominal pain,Mild
+2026-11-05 15:59:51,Voveran,diclofenac,50 mg,71,Female,Patna,headache,Mild
+2026-09-07 13:33:51,Ecosprin,aspirin,75 mg,22,Female,Patna,dizziness,Mild
+2026-10-22 22:23:51,Ciplox,ciprofloxacin,500 mg,39,Male,Jaipur,dizziness,Moderate
+2026-11-12 03:34:51,Glycomet,metformin,500 mg,55,Female,Delhi,alopecia,Moderate
+2026-09-12 05:21:51,Dolo 650,paracetamol,650 mg,66,Female,Mumbai,nausea,Moderate
+2026-10-03 23:20:51,Voveran,diclofenac,50 mg,47,Male,Delhi,nausea,Mild
+2026-10-14 02:57:51,Telma,telmisartan,40 mg,40,Female,Chennai,fatigue,Mild
+2026-11-16 13:41:51,Atorva,atorvastatin,10 mg,26,Female,Lucknow,abdominal pain,Moderate
+2026-09-22 16:47:51,Augmentin,amoxicillin,625 mg,54,Male,Mumbai,nausea,Mild
+2026-09-21 05:45:51,Crocin,paracetamol,500 mg,50,Female,Jaipur,headache,Moderate
+2026-09-18 02:31:51,Thyronorm,levothyroxine,50 mcg,73,Female,Mumbai,fatigue,Mild
+2026-10-22 09:07:51,Brufen,ibuprofen,400 mg,17,Female,Patna,fatigue,Moderate
+2026-11-19 06:39:51,Thyronorm,levothyroxine,50 mcg,26,Male,Mumbai,weight decreased,Severe
+2026-09-21 23:42:51,Amlong,amlodipine,5 mg,34,Male,Bengaluru,rash,Moderate
+2026-11-19 19:50:51,Brufen,ibuprofen,400 mg,62,Female,Mumbai,dizziness,Mild
+2026-11-02 00:13:51,Azithral,azithromycin,500 mg,34,Male,Delhi,abdominal pain,Mild
+2026-10-24 19:49:51,Dolo 650,paracetamol,650 mg,39,Male,Mumbai,headache,Mild
+2026-10-01 11:59:51,Montair,montelukast,10 mg,33,Female,Bengaluru,abdominal pain,Mild
+2026-11-01 03:43:51,Amlong,amlodipine,5 mg,39,Female,Lucknow,fatigue,Mild
+2026-09-13 07:33:51,Augmentin,amoxicillin,625 mg,32,Male,Kolkata,nausea,Moderate
+2026-12-02 17:08:51,Azithral,azithromycin,500 mg,42,Male,Kolkata,rash,Severe
+2026-09-28 21:10:51,Augmentin,amoxicillin,625 mg,58,Male,Jaipur,pruritus,Mild
+2026-10-14 09:20:51,Telma,telmisartan,40 mg,43,Female,Chennai,diarrhoea,Moderate
+2026-09-18 06:24:51,Montair,montelukast,10 mg,26,Male,Chennai,headache,Mild
+2026-09-18 06:24:51,Montair,montelukast,10 mg,26,Male,Chennai,fatigue,Mild
+2026-10-06 21:17:51,Ecosprin,aspirin,75 mg,74,Female,Chennai,dizziness,Mild
+2026-11-28 10:50:51,Pan 40,pantoprazole,40 mg,14,Female,Chennai,abdominal pain,Mild
+2026-09-29 05:00:51,Thyronorm,levothyroxine,50 mcg,43,Female,Delhi,weight decreased,Mild
+2026-09-14 19:46:51,Ciplox,ciprofloxacin,500 mg,53,Female,Chennai,headache,Moderate
+2026-10-17 00:09:51,Glycomet,metformin,500 mg,64,Female,Patna,abdominal pain,Moderate
+2026-11-06 07:32:51,Montair,montelukast,10 mg,25,Male,Delhi,rash,Moderate
+2026-11-30 00:12:51,Glycomet,metformin,500 mg,47,Male,Chennai,alopecia,Mild
+2026-11-28 15:50:51,Glycomet,metformin,500 mg,57,Male,Chennai,alopecia,Mild
+2026-09-27 03:24:51,Telma,telmisartan,40 mg,25,Female,Lucknow,dizziness,Mild
+2026-09-25 22:31:51,Glycomet,metformin,500 mg,38,Male,Bengaluru,abdominal pain,Moderate
+2026-10-02 23:44:51,Augmentin,amoxicillin,625 mg,67,Male,Bengaluru,fatigue,Mild
+2026-12-01 07:19:51,Montair,montelukast,10 mg,15,Male,Mumbai,palpitations,Mild
+2026-10-03 18:21:51,Voveran,diclofenac,50 mg,51,Male,Lucknow,nausea,Moderate
+2026-11-20 18:25:51,Thyronorm,levothyroxine,50 mcg,34,Male,Jaipur,dizziness,Mild
+2026-09-07 14:24:51,Crocin,paracetamol,500 mg,61,Female,Patna,rash,Mild
+2026-09-28 21:10:51,Augmentin,amoxicillin,625 mg,58,Male,Jaipur,nausea,Mild
+2026-09-14 19:50:51,Pan 40,pantoprazole,40 mg,35,Male,Bengaluru,headache,Mild
+2026-09-19 23:51:51,Ecosprin,aspirin,75 mg,41,Female,Lucknow,nausea,Mild
+2026-11-09 23:49:51,Glycomet,metformin,500 mg,50,Female,Chennai,fatigue,Severe
+2026-11-24 18:52:51,Cetzine,cetirizine,10 mg,13,Female,Patna,dizziness,Moderate
+2026-09-10 18:06:51,Amlong,amlodipine,5 mg,51,Male,Chennai,palpitations,Moderate
+2026-10-21 11:09:51,Brufen,ibuprofen,400 mg,34,Female,Delhi,dizziness,Moderate
+2026-11-14 11:44:51,Azithral,azithromycin,500 mg,38,Female,Delhi,fatigue,Mild
+2026-10-04 21:02:51,Crocin,paracetamol,500 mg,27,Male,Chennai,vomiting,Severe
+2026-09-07 05:38:51,Dolo 650,paracetamol,650 mg,46,Male,Jaipur,headache,Mild
+2026-11-22 13:03:51,Amlong,amlodipine,5 mg,44,Male,Kolkata,palpitations,Mild
+2026-10-12 03:03:51,Thyronorm,levothyroxine,50 mcg,65,Male,Patna,dizziness,Moderate
+2026-12-04 01:28:51,Augmentin,amoxicillin,625 mg,39,Female,Kolkata,vomiting,Mild
+2026-09-27 11:43:51,Voveran,diclofenac,50 mg,47,Female,Mumbai,headache,Severe
+2026-12-01 22:38:51,Cetzine,cetirizine,10 mg,48,Male,Mumbai,nausea,Moderate
+2026-09-21 04:51:51,Ciplox,ciprofloxacin,500 mg,48,Male,Patna,dizziness,Mild
+2026-12-02 22:17:51,Brufen,ibuprofen,400 mg,18,Female,Delhi,dizziness,Mild
+2026-10-14 07:20:51,Ecosprin,aspirin,75 mg,34,Male,Patna,nausea,Mild
+2026-09-12 15:56:51,Ciplox,ciprofloxacin,500 mg,52,Female,Delhi,dizziness,Mild
+2026-10-22 14:08:51,Augmentin,amoxicillin,625 mg,38,Female,Delhi,nausea,Mild
+2026-09-23 02:51:51,Amlong,amlodipine,5 mg,38,Female,Delhi,fatigue,Severe
+2026-10-16 09:21:51,Montair,montelukast,10 mg,17,Female,Delhi,rash,Moderate
+2026-10-11 06:21:51,Cetzine,cetirizine,10 mg,25,Female,Bengaluru,headache,Mild
+2026-12-02 15:05:51,Telma,telmisartan,40 mg,42,Female,Lucknow,cough,Moderate
+2026-10-19 03:07:51,Glycomet,metformin,500 mg,19,Female,Patna,nausea,Mild
+2026-10-03 10:13:51,Glycomet,metformin,500 mg,43,Male,Jaipur,abdominal pain,Mild
+2026-11-22 16:05:51,Azithral,azithromycin,500 mg,64,Female,Jaipur,dizziness,Mild
+2026-09-07 18:00:51,Azithral,azithromycin,500 mg,24,Female,Bengaluru,diarrhoea,Mild
+2026-11-16 13:41:51,Atorva,atorvastatin,10 mg,26,Female,Lucknow,fatigue,Moderate
+2026-11-23 23:08:51,Augmentin,amoxicillin,625 mg,39,Male,Patna,fatigue,Moderate
+2026-11-27 04:00:51,Atorva,atorvastatin,10 mg,43,Female,Jaipur,nausea,Mild
+2026-09-25 04:43:51,Telma,telmisartan,40 mg,24,Female,Lucknow,headache,Mild
+2026-12-04 17:07:51,Dolo 650,paracetamol,650 mg,5,Female,Bengaluru,headache,Mild
+2026-11-13 03:16:51,Thyronorm,levothyroxine,50 mcg,5,Male,Bengaluru,insomnia,Mild
+2026-11-12 00:19:51,Brufen,ibuprofen,400 mg,34,Male,Lucknow,vomiting,Mild
+2026-11-18 04:00:51,Montair,montelukast,10 mg,28,Female,Mumbai,palpitations,Mild
+2026-09-07 02:47:51,Ecosprin,aspirin,75 mg,44,Male,Chennai,dizziness,Mild
+2026-10-22 03:11:51,Pan 40,pantoprazole,40 mg,60,Male,Patna,dizziness,Moderate
+2026-09-15 10:41:51,Ciplox,ciprofloxacin,500 mg,62,Female,Bengaluru,insomnia,Mild
+2026-09-15 13:46:51,Ecosprin,aspirin,75 mg,43,Male,Lucknow,abdominal pain,Moderate
+2026-11-11 23:44:51,Telma,telmisartan,40 mg,44,Male,Lucknow,cough,Mild
+2026-10-13 13:11:51,Azithral,azithromycin,500 mg,26,Male,Chennai,nausea,Mild
+2026-12-01 22:42:51,Montair,montelukast,10 mg,19,Male,Bengaluru,nausea,Moderate
+2026-11-18 11:06:51,Montair,montelukast,10 mg,28,Male,Mumbai,palpitations,Moderate
+2026-09-25 06:04:51,Amlong,amlodipine,5 mg,44,Female,Jaipur,headache,Moderate
+2026-10-23 22:25:51,Cetzine,cetirizine,10 mg,57,Female,Jaipur,dizziness,Moderate
+2026-11-21 22:07:51,Thyronorm,levothyroxine,50 mcg,49,Female,Jaipur,fatigue,Mild
+2026-10-10 02:00:51,Thyronorm,levothyroxine,50 mcg,38,Male,Patna,insomnia,Mild
+2026-11-01 07:26:51,Ciplox,ciprofloxacin,500 mg,31,Female,Delhi,diarrhoea,Mild
+2026-09-23 13:06:51,Voveran,diclofenac,50 mg,46,Male,Jaipur,nausea,Mild
+2026-10-06 05:15:51,Brufen,ibuprofen,400 mg,42,Female,Lucknow,abdominal pain,Severe
+2026-10-24 19:49:51,Dolo 650,paracetamol,650 mg,39,Male,Mumbai,dizziness,Mild
+2026-10-20 17:14:51,Crocin,paracetamol,500 mg,63,Male,Lucknow,rash,Mild
+2026-09-13 09:27:51,Voveran,diclofenac,50 mg,47,Male,Jaipur,headache,Mild
+2026-11-17 13:32:51,Glycomet,metformin,500 mg,52,Male,Lucknow,alopecia,Mild
+2026-11-29 08:47:51,Azithral,azithromycin,500 mg,47,Male,Bengaluru,vomiting,Mild
+2026-10-14 00:39:51,Ecosprin,aspirin,75 mg,43,Female,Kolkata,dizziness,Mild
+2026-11-02 19:09:51,Augmentin,amoxicillin,625 mg,70,Female,Mumbai,rash,Mild
+2026-09-13 14:57:51,Atorva,atorvastatin,10 mg,61,Female,Mumbai,myalgia,Moderate
+2026-11-27 02:03:51,Dolo 650,paracetamol,650 mg,49,Female,Jaipur,vomiting,Mild
+2026-09-08 00:59:51,Brufen,ibuprofen,400 mg,37,Male,Delhi,abdominal pain,Mild
+2026-11-25 23:58:51,Brufen,ibuprofen,400 mg,51,Female,Bengaluru,nausea,Mild
+2026-11-12 11:25:51,Ecosprin,aspirin,75 mg,14,Male,Bengaluru,nausea,Mild
+2026-11-13 12:13:51,Telma,telmisartan,40 mg,32,Male,Kolkata,dizziness,Mild
+2026-09-06 08:04:51,Amlong,amlodipine,5 mg,42,Male,Bengaluru,dizziness,Moderate
+2026-11-25 10:12:51,Brufen,ibuprofen,400 mg,61,Female,Kolkata,nausea,Moderate
+2026-10-07 04:56:51,Cetzine,cetirizine,10 mg,34,Male,Lucknow,headache,Mild
+2026-10-17 11:58:51,Montair,montelukast,10 mg,62,Female,Bengaluru,headache,Moderate
+2026-11-26 14:13:51,Glycomet,metformin,500 mg,52,Female,Bengaluru,alopecia,Moderate
+2026-09-26 17:09:51,Voveran,diclofenac,50 mg,51,Male,Kolkata,nausea,Mild
+2026-11-14 19:44:51,Montair,montelukast,10 mg,40,Male,Patna,fatigue,Mild
+2026-09-07 19:53:51,Glycomet,metformin,500 mg,34,Male,Jaipur,fatigue,Moderate
+2026-10-25 15:58:51,Amlong,amlodipine,5 mg,36,Male,Jaipur,palpitations,Severe
+2026-10-10 16:09:51,Pan 40,pantoprazole,40 mg,48,Male,Mumbai,diarrhoea,Severe
+2026-11-26 19:09:51,Glycomet,metformin,500 mg,53,Male,Mumbai,alopecia,Severe
+2026-11-12 04:58:51,Atorva,atorvastatin,10 mg,37,Male,Delhi,diarrhoea,Moderate
+2026-09-15 00:57:51,Dolo 650,paracetamol,650 mg,45,Female,Lucknow,pruritus,Moderate
+2026-11-22 22:35:51,Crocin,paracetamol,500 mg,53,Female,Mumbai,dizziness,Severe
+2026-12-01 17:03:51,Thyronorm,levothyroxine,50 mcg,13,Male,Mumbai,headache,Mild
+2026-10-14 00:39:51,Ecosprin,aspirin,75 mg,43,Female,Kolkata,abdominal pain,Mild
+2026-09-18 03:37:51,Telma,telmisartan,40 mg,27,Female,Mumbai,dizziness,Mild
+2026-11-02 11:21:51,Azithral,azithromycin,500 mg,61,Male,Mumbai,headache,Moderate
+2026-10-20 15:42:51,Atorva,atorvastatin,10 mg,53,Female,Mumbai,diarrhoea,Moderate
+2026-10-23 22:09:51,Brufen,ibuprofen,400 mg,47,Male,Kolkata,vomiting,Severe
+2026-09-22 01:01:51,Amlong,amlodipine,5 mg,27,Female,Bengaluru,dizziness,Moderate
+2026-10-09 15:06:51,Crocin,paracetamol,500 mg,16,Male,Delhi,abdominal pain,Mild
+2026-10-13 19:29:51,Amlong,amlodipine,5 mg,60,Male,Kolkata,headache,Mild
+2026-10-19 15:27:51,Telma,telmisartan,40 mg,38,Female,Patna,fatigue,Mild
+2026-11-28 18:27:51,Amlong,amlodipine,5 mg,53,Female,Chennai,dizziness,Mild
+2026-09-17 18:53:51,Ciplox,ciprofloxacin,500 mg,22,Male,Chennai,insomnia,Mild
+2026-09-08 09:57:51,Glycomet,metformin,500 mg,64,Male,Kolkata,abdominal pain,Moderate
+2026-09-20 13:52:51,Glycomet,metformin,500 mg,61,Female,Patna,diarrhoea,Mild
+2026-10-15 09:18:51,Thyronorm,levothyroxine,50 mcg,23,Male,Mumbai,weight decreased,Mild
+2026-11-01 17:30:51,Montair,montelukast,10 mg,66,Male,Mumbai,diarrhoea,Mild
+2026-11-29 12:49:51,Glycomet,metformin,500 mg,52,Male,Chennai,alopecia,Mild
+2026-09-16 08:41:51,Thyronorm,levothyroxine,50 mcg,52,Male,Jaipur,palpitations,Moderate
+2026-11-08 03:25:51,Azithral,azithromycin,500 mg,32,Male,Bengaluru,nausea,Severe
+2026-09-30 07:44:51,Cetzine,cetirizine,10 mg,23,Female,Mumbai,dry mouth,Mild
+2026-11-10 04:26:51,Glycomet,metformin,500 mg,50,Female,Jaipur,alopecia,Mild
+2026-11-24 03:52:51,Dolo 650,paracetamol,650 mg,30,Female,Patna,vomiting,Mild
+2026-10-08 03:20:51,Dolo 650,paracetamol,650 mg,32,Female,Mumbai,vomiting,Mild
+2026-11-30 12:36:51,Augmentin,amoxicillin,625 mg,12,Male,Chennai,nausea,Mild
+2026-11-06 07:32:51,Montair,montelukast,10 mg,25,Male,Delhi,abdominal pain,Moderate
+2026-10-17 13:51:51,Telma,telmisartan,40 mg,43,Male,Jaipur,dizziness,Mild
+2026-11-15 18:01:51,Dolo 650,paracetamol,650 mg,59,Male,Jaipur,nausea,Mild
+2026-10-30 12:09:51,Cetzine,cetirizine,10 mg,15,Female,Bengaluru,dry mouth,Moderate
+2026-11-01 23:50:51,Amlong,amlodipine,5 mg,58,Female,Jaipur,headache,Moderate
+2026-10-23 22:36:51,Augmentin,amoxicillin,625 mg,63,Female,Mumbai,rash,Mild
+2026-11-17 17:50:51,Crocin,paracetamol,500 mg,48,Male,Kolkata,vomiting,Mild
+2026-11-16 01:50:51,Pan 40,pantoprazole,40 mg,22,Male,Bengaluru,diarrhoea,Mild
+2026-09-17 19:53:51,Azithral,azithromycin,500 mg,42,Female,Mumbai,fatigue,Mild
+2026-10-30 07:16:51,Thyronorm,levothyroxine,50 mcg,30,Male,Lucknow,headache,Mild
+2026-11-06 08:12:51,Voveran,diclofenac,50 mg,47,Male,Lucknow,dizziness,Mild
+2026-11-12 00:56:51,Ecosprin,aspirin,75 mg,70,Female,Kolkata,dizziness,Moderate
+2026-11-19 19:50:51,Brufen,ibuprofen,400 mg,62,Female,Mumbai,abdominal pain,Mild
+2026-09-29 03:32:51,Glycomet,metformin,500 mg,10,Female,Mumbai,vomiting,Mild
+2026-11-14 00:12:51,Glycomet,metformin,500 mg,57,Female,Chennai,alopecia,Mild
+2026-09-23 04:30:51,Dolo 650,paracetamol,650 mg,46,Male,Bengaluru,pruritus,Mild
+2026-11-22 01:02:51,Crocin,paracetamol,500 mg,37,Male,Lucknow,nausea,Mild
+2026-09-07 11:52:51,Cetzine,cetirizine,10 mg,44,Male,Kolkata,headache,Mild
+2026-09-16 00:28:51,Amlong,amlodipine,5 mg,48,Female,Patna,oedema peripheral,Mild
+2026-10-05 19:32:51,Dolo 650,paracetamol,650 mg,47,Male,Lucknow,pruritus,Mild
+2026-10-30 04:53:51,Amlong,amlodipine,5 mg,17,Male,Lucknow,dizziness,Moderate
+2026-10-04 20:02:51,Glycomet,metformin,500 mg,43,Male,Patna,nausea,Mild
+2026-09-13 10:43:51,Atorva,atorvastatin,10 mg,21,Male,Chennai,fatigue,Mild
+2026-11-10 11:22:51,Telma,telmisartan,40 mg,34,Male,Kolkata,fatigue,Mild
+2026-11-26 04:14:51,Azithral,azithromycin,500 mg,24,Male,Mumbai,abdominal pain,Mild
+2026-12-02 13:27:51,Telma,telmisartan,40 mg,62,Male,Patna,cough,Mild
+2026-10-24 07:22:51,Thyronorm,levothyroxine,50 mcg,42,Male,Delhi,rash,Mild
+2026-09-17 18:28:51,Dolo 650,paracetamol,650 mg,29,Female,Kolkata,nausea,Mild
+2026-10-13 18:52:51,Augmentin,amoxicillin,625 mg,41,Male,Delhi,dizziness,Mild
+2026-09-22 05:37:51,Atorva,atorvastatin,10 mg,41,Female,Mumbai,myalgia,Moderate
+2026-10-21 11:09:51,Brufen,ibuprofen,400 mg,34,Female,Delhi,vomiting,Moderate
+2026-10-10 08:03:51,Thyronorm,levothyroxine,50 mcg,37,Female,Bengaluru,palpitations,Mild
+2026-09-10 22:45:51,Ecosprin,aspirin,75 mg,48,Male,Kolkata,abdominal pain,Mild
+2026-10-17 01:57:51,Amlong,amlodipine,5 mg,50,Female,Chennai,palpitations,Mild
+2026-10-20 08:23:51,Telma,telmisartan,40 mg,5,Male,Mumbai,fatigue,Mild
+2026-09-13 08:59:51,Montair,montelukast,10 mg,46,Male,Jaipur,nausea,Moderate
+2026-09-10 03:37:51,Crocin,paracetamol,500 mg,49,Female,Kolkata,nausea,Mild
+2026-11-01 16:40:51,Ecosprin,aspirin,75 mg,54,Female,Patna,nausea,Mild
+2026-11-19 04:07:51,Amlong,amlodipine,5 mg,48,Male,Bengaluru,oedema peripheral,Severe
+2026-10-07 04:12:51,Atorva,atorvastatin,10 mg,25,Male,Chennai,diarrhoea,Mild
+2026-09-24 15:07:51,Voveran,diclofenac,50 mg,50,Male,Jaipur,nausea,Moderate
+2026-11-30 15:24:51,Thyronorm,levothyroxine,50 mcg,16,Male,Kolkata,nausea,Moderate
+2026-10-18 14:32:51,Amlong,amlodipine,5 mg,57,Female,Bengaluru,fatigue,Mild
+2026-11-15 06:28:51,Ecosprin,aspirin,75 mg,64,Male,Chennai,rash,Mild
+2026-11-02 14:43:51,Glycomet,metformin,500 mg,47,Male,Mumbai,abdominal pain,Mild
+2026-10-29 08:15:51,Cetzine,cetirizine,10 mg,12,Male,Jaipur,dizziness,Moderate
+2026-09-22 05:10:51,Thyronorm,levothyroxine,50 mcg,37,Female,Delhi,weight decreased,Moderate
+2026-09-13 16:20:51,Dolo 650,paracetamol,650 mg,66,Female,Jaipur,pruritus,Mild
+2026-09-22 05:06:51,Azithral,azithromycin,500 mg,32,Female,Chennai,rash,Mild
+2026-09-30 12:25:51,Dolo 650,paracetamol,650 mg,5,Male,Chennai,headache,Mild
+2026-12-03 10:06:51,Telma,telmisartan,40 mg,54,Female,Chennai,fatigue,Moderate
+2026-11-04 07:19:51,Voveran,diclofenac,50 mg,57,Male,Chennai,nausea,Severe
+2026-11-29 16:07:51,Cetzine,cetirizine,10 mg,42,Female,Jaipur,dizziness,Mild
+2026-10-30 13:51:51,Ciplox,ciprofloxacin,500 mg,37,Male,Mumbai,diarrhoea,Moderate
+2026-11-18 05:00:51,Azithral,azithromycin,500 mg,31,Female,Lucknow,nausea,Mild
+2026-11-17 04:59:51,Montair,montelukast,10 mg,24,Female,Delhi,palpitations,Moderate
+2026-10-13 12:38:51,Augmentin,amoxicillin,625 mg,35,Male,Delhi,nausea,Mild
+2026-10-07 00:40:51,Telma,telmisartan,40 mg,40,Female,Chennai,fatigue,Mild
+2026-10-24 08:06:51,Voveran,diclofenac,50 mg,18,Male,Chennai,dizziness,Mild
+2026-09-22 22:30:51,Amlong,amlodipine,5 mg,74,Female,Chennai,fatigue,Mild
+2026-11-09 18:19:51,Telma,telmisartan,40 mg,57,Female,Lucknow,cough,Mild
+2026-09-10 23:41:51,Cetzine,cetirizine,10 mg,60,Male,Bengaluru,dry mouth,Mild
+2026-10-12 15:15:51,Thyronorm,levothyroxine,50 mcg,12,Male,Lucknow,palpitations,Mild
+2026-11-23 08:34:51,Montair,montelukast,10 mg,20,Female,Patna,fatigue,Mild
+2026-09-30 07:08:51,Dolo 650,paracetamol,650 mg,40,Female,Jaipur,rash,Mild
+2026-09-29 05:00:51,Thyronorm,levothyroxine,50 mcg,43,Female,Delhi,insomnia,Mild
+2026-09-06 02:55:51,Cetzine,cetirizine,10 mg,52,Male,Chennai,headache,Mild
+2026-11-23 23:08:51,Augmentin,amoxicillin,625 mg,39,Male,Patna,vomiting,Moderate
+2026-10-29 14:00:51,Dolo 650,paracetamol,650 mg,34,Female,Lucknow,headache,Moderate
+2026-10-15 04:32:51,Glycomet,metformin,500 mg,49,Female,Chennai,diarrhoea,Moderate
+2026-11-29 17:36:51,Glycomet,metformin,500 mg,48,Female,Jaipur,alopecia,Mild
+2026-10-16 05:33:51,Cetzine,cetirizine,10 mg,29,Female,Jaipur,dry mouth,Mild
+2026-09-14 19:50:51,Pan 40,pantoprazole,40 mg,35,Male,Bengaluru,abdominal pain,Mild
+2026-10-26 08:05:51,Voveran,diclofenac,50 mg,41,Female,Delhi,nausea,Moderate
+2026-10-14 20:36:51,Augmentin,amoxicillin,625 mg,75,Male,Mumbai,dizziness,Mild
+2026-09-15 15:55:51,Cetzine,cetirizine,10 mg,32,Female,Delhi,dizziness,Mild
+2026-10-07 17:06:51,Crocin,paracetamol,500 mg,44,Female,Mumbai,vomiting,Mild
+2026-09-17 18:28:51,Dolo 650,paracetamol,650 mg,29,Female,Kolkata,vomiting,Mild
+2026-09-15 13:33:51,Ecosprin,aspirin,75 mg,31,Female,Jaipur,fatigue,Mild
+2026-09-25 00:13:51,Augmentin,amoxicillin,625 mg,62,Male,Bengaluru,rash,Mild
+2026-11-29 10:57:51,Telma,telmisartan,40 mg,61,Female,Jaipur,dizziness,Mild
+2026-10-22 17:45:51,Amlong,amlodipine,5 mg,37,Female,Patna,headache,Mild
+2026-09-24 11:56:51,Dolo 650,paracetamol,650 mg,31,Male,Delhi,pruritus,Moderate
+2026-10-03 20:43:51,Augmentin,amoxicillin,625 mg,48,Male,Chennai,dizziness,Mild
+2026-10-01 18:59:51,Crocin,paracetamol,500 mg,37,Female,Bengaluru,pruritus,Mild
+2026-10-16 10:27:51,Glycomet,metformin,500 mg,62,Male,Mumbai,diarrhoea,Mild
+2026-11-19 21:47:51,Montair,montelukast,10 mg,35,Female,Chennai,rash,Moderate
+2026-11-02 20:03:51,Cetzine,cetirizine,10 mg,50,Male,Chennai,dry mouth,Mild
+2026-11-17 07:38:51,Crocin,paracetamol,500 mg,54,Male,Jaipur,headache,Moderate
+2026-09-21 04:36:51,Dolo 650,paracetamol,650 mg,63,Female,Bengaluru,nausea,Moderate
+2026-09-22 23:13:51,Azithral,azithromycin,500 mg,59,Male,Chennai,nausea,Mild
+2026-09-20 10:33:51,Cetzine,cetirizine,10 mg,63,Female,Delhi,dizziness,Mild
+2026-09-24 01:47:51,Montair,montelukast,10 mg,30,Male,Mumbai,abdominal pain,Mild
+2026-11-23 12:57:51,Ciplox,ciprofloxacin,500 mg,22,Female,Chennai,rash,Severe
+2026-11-29 05:04:51,Augmentin,amoxicillin,625 mg,30,Male,Lucknow,pruritus,Moderate
+2026-09-25 10:57:51,Voveran,diclofenac,50 mg,49,Female,Delhi,rash,Moderate
+2026-12-04 08:54:51,Montair,montelukast,10 mg,18,Female,Mumbai,palpitations,Moderate
+2026-10-12 05:04:51,Montair,montelukast,10 mg,33,Male,Mumbai,headache,Moderate
+2026-11-22 16:05:51,Azithral,azithromycin,500 mg,64,Female,Jaipur,nausea,Mild
+2026-11-16 22:25:51,Thyronorm,levothyroxine,50 mcg,39,Female,Jaipur,fatigue,Mild
+2026-11-29 16:07:51,Cetzine,cetirizine,10 mg,42,Female,Jaipur,somnolence,Mild
+2026-11-20 06:11:51,Brufen,ibuprofen,400 mg,43,Female,Lucknow,headache,Moderate
+2026-10-09 15:06:51,Crocin,paracetamol,500 mg,16,Male,Delhi,nausea,Mild
+2026-09-08 09:57:51,Glycomet,metformin,500 mg,64,Male,Kolkata,nausea,Moderate
+2026-11-20 23:00:51,Thyronorm,levothyroxine,50 mcg,21,Male,Lucknow,insomnia,Severe
+2026-09-19 20:52:51,Amlong,amlodipine,5 mg,38,Female,Chennai,abdominal pain,Mild
+2026-09-06 02:55:51,Cetzine,cetirizine,10 mg,52,Male,Chennai,dizziness,Mild
+2026-10-27 07:08:51,Crocin,paracetamol,500 mg,34,Female,Kolkata,headache,Mild
+2026-11-27 01:08:51,Atorva,atorvastatin,10 mg,52,Male,Delhi,fatigue,Moderate
+2026-09-12 15:56:51,Ciplox,ciprofloxacin,500 mg,52,Female,Delhi,headache,Mild
+2026-11-26 21:04:51,Glycomet,metformin,500 mg,49,Male,Jaipur,alopecia,Mild
+2026-11-30 17:12:51,Voveran,diclofenac,50 mg,5,Female,Mumbai,nausea,Mild
+2026-11-12 11:25:51,Ecosprin,aspirin,75 mg,14,Male,Bengaluru,vomiting,Mild
+2026-09-13 14:57:51,Atorva,atorvastatin,10 mg,61,Female,Mumbai,headache,Moderate
+2026-09-08 00:59:51,Brufen,ibuprofen,400 mg,37,Male,Delhi,headache,Mild
+2026-10-30 15:53:51,Montair,montelukast,10 mg,51,Female,Delhi,diarrhoea,Mild
+2026-11-15 16:07:51,Thyronorm,levothyroxine,50 mcg,45,Male,Chennai,fatigue,Severe
+2026-11-12 23:45:51,Telma,telmisartan,40 mg,13,Female,Kolkata,diarrhoea,Mild
+2026-11-08 08:39:51,Amlong,amlodipine,5 mg,17,Male,Patna,headache,Moderate
+2026-10-12 06:29:51,Dolo 650,paracetamol,650 mg,50,Female,Patna,rash,Mild
+2026-10-02 18:35:51,Brufen,ibuprofen,400 mg,22,Female,Chennai,rash,Mild
+2026-10-22 17:21:51,Pan 40,pantoprazole,40 mg,55,Male,Jaipur,dizziness,Severe
+2026-09-21 23:42:51,Amlong,amlodipine,5 mg,34,Male,Bengaluru,headache,Moderate
+2026-11-28 11:17:51,Augmentin,amoxicillin,625 mg,26,Male,Lucknow,nausea,Mild
+2026-09-09 02:06:51,Montair,montelukast,10 mg,26,Female,Kolkata,fatigue,Mild
+2026-09-08 15:40:51,Crocin,paracetamol,500 mg,42,Female,Mumbai,vomiting,Mild
+2026-11-24 10:12:51,Ciplox,ciprofloxacin,500 mg,37,Male,Jaipur,nausea,Mild
+2026-10-09 01:41:51,Azithral,azithromycin,500 mg,49,Male,Chennai,diarrhoea,Mild
+2026-11-27 04:00:51,Atorva,atorvastatin,10 mg,43,Female,Jaipur,fatigue,Mild
+2026-10-15 19:50:51,Crocin,paracetamol,500 mg,23,Male,Kolkata,vomiting,Mild
+2026-11-30 02:59:51,Amlong,amlodipine,5 mg,35,Female,Bengaluru,fatigue,Severe
+2026-12-02 17:08:51,Azithral,azithromycin,500 mg,42,Male,Kolkata,diarrhoea,Severe
+2026-11-22 16:09:51,Voveran,diclofenac,50 mg,37,Male,Jaipur,rash,Mild
+2026-11-02 01:38:51,Crocin,paracetamol,500 mg,67,Female,Delhi,vomiting,Mild
+2026-10-15 18:17:51,Thyronorm,levothyroxine,50 mcg,68,Female,Jaipur,rash,Moderate
+2026-10-09 05:56:51,Glycomet,metformin,500 mg,63,Female,Kolkata,fatigue,Mild
+2026-10-30 07:31:51,Ecosprin,aspirin,75 mg,47,Male,Jaipur,dizziness,Mild
+2026-09-11 17:39:51,Brufen,ibuprofen,400 mg,42,Male,Delhi,vomiting,Moderate
+2026-11-30 14:21:51,Telma,telmisartan,40 mg,44,Male,Patna,fatigue,Moderate
+2026-09-17 07:33:51,Brufen,ibuprofen,400 mg,24,Female,Patna,abdominal pain,Mild
+2026-10-15 15:43:51,Ciplox,ciprofloxacin,500 mg,25,Female,Mumbai,nausea,Mild
+2026-10-23 06:59:51,Ecosprin,aspirin,75 mg,29,Male,Mumbai,nausea,Moderate
+2026-09-21 23:42:51,Amlong,amlodipine,5 mg,34,Male,Bengaluru,palpitations,Moderate
+2026-11-16 08:20:51,Telma,telmisartan,40 mg,40,Male,Patna,cough,Mild
+2026-10-11 00:13:51,Azithral,azithromycin,500 mg,74,Female,Mumbai,diarrhoea,Mild
+2026-09-25 17:47:51,Augmentin,amoxicillin,625 mg,12,Male,Delhi,nausea,Moderate
+2026-10-10 08:03:51,Thyronorm,levothyroxine,50 mcg,37,Female,Bengaluru,insomnia,Mild
+2026-09-24 11:53:51,Azithral,azithromycin,500 mg,33,Male,Lucknow,dizziness,Mild
+2026-09-23 13:06:51,Voveran,diclofenac,50 mg,46,Male,Jaipur,rash,Mild
+2026-11-16 01:50:51,Pan 40,pantoprazole,40 mg,22,Male,Bengaluru,dizziness,Mild
+2026-10-20 15:39:51,Amlong,amlodipine,5 mg,25,Female,Patna,abdominal pain,Mild
+2026-09-18 10:22:51,Glycomet,metformin,500 mg,29,Male,Mumbai,nausea,Mild
+2026-11-24 10:57:51,Thyronorm,levothyroxine,50 mcg,32,Male,Chennai,palpitations,Mild
+2026-11-19 12:19:51,Augmentin,amoxicillin,625 mg,81,Male,Lucknow,nausea,Severe
+2026-10-04 14:38:51,Pan 40,pantoprazole,40 mg,62,Female,Chennai,abdominal pain,Moderate
+2026-11-13 18:27:51,Azithral,azithromycin,500 mg,90,Female,Delhi,rash,Severe
+2026-09-21 02:34:51,Pan 40,pantoprazole,40 mg,46,Male,Delhi,dizziness,Severe
+2026-11-22 07:07:51,Telma,telmisartan,40 mg,40,Female,Patna,cough,Severe
+2026-11-17 17:50:51,Crocin,paracetamol,500 mg,48,Male,Kolkata,rash,Mild
+2026-10-02 09:05:51,Augmentin,amoxicillin,625 mg,23,Male,Delhi,rash,Mild
+2026-09-18 10:22:51,Glycomet,metformin,500 mg,29,Male,Mumbai,abdominal pain,Mild
+2026-11-24 07:06:51,Amlong,amlodipine,5 mg,38,Male,Kolkata,headache,Moderate
+2026-11-27 08:26:51,Ciplox,ciprofloxacin,500 mg,26,Male,Chennai,nausea,Mild
+2026-10-19 15:31:51,Atorva,atorvastatin,10 mg,28,Male,Kolkata,fatigue,Mild
+2026-10-29 14:45:51,Montair,montelukast,10 mg,58,Male,Bengaluru,abdominal pain,Mild
+2026-09-09 10:23:51,Atorva,atorvastatin,10 mg,51,Male,Lucknow,myalgia,Moderate
+2026-11-14 22:56:51,Voveran,diclofenac,50 mg,43,Female,Delhi,rash,Severe
+2026-10-28 01:36:51,Dolo 650,paracetamol,650 mg,33,Female,Jaipur,headache,Moderate
+2026-10-12 15:15:51,Thyronorm,levothyroxine,50 mcg,12,Male,Lucknow,rash,Mild
+2026-11-01 02:32:51,Amlong,amlodipine,5 mg,50,Male,Bengaluru,dizziness,Mild
+2026-10-16 13:22:51,Augmentin,amoxicillin,625 mg,43,Female,Bengaluru,nausea,Moderate
+2026-10-05 15:47:51,Brufen,ibuprofen,400 mg,65,Female,Bengaluru,nausea,Mild
+2026-11-28 07:31:51,Brufen,ibuprofen,400 mg,48,Female,Mumbai,rash,Mild
+2026-10-11 00:13:51,Azithral,azithromycin,500 mg,74,Female,Mumbai,nausea,Mild
+2026-11-02 22:09:51,Pan 40,pantoprazole,40 mg,60,Male,Jaipur,headache,Mild
+2026-11-22 16:02:51,Ciplox,ciprofloxacin,500 mg,46,Female,Jaipur,diarrhoea,Mild
+2026-11-26 12:09:51,Ecosprin,aspirin,75 mg,55,Male,Delhi,abdominal pain,Mild
+2026-11-19 15:52:51,Telma,telmisartan,40 mg,57,Female,Lucknow,cough,Mild
+2026-10-22 22:23:51,Ciplox,ciprofloxacin,500 mg,39,Male,Jaipur,headache,Moderate
+2026-10-16 14:57:51,Glycomet,metformin,500 mg,59,Male,Bengaluru,abdominal pain,Moderate
+2026-10-28 11:40:51,Thyronorm,levothyroxine,50 mcg,15,Female,Patna,headache,Mild
+2026-11-14 05:28:51,Ecosprin,aspirin,75 mg,78,Female,Lucknow,abdominal pain,Mild
+2026-09-28 19:04:51,Voveran,diclofenac,50 mg,37,Female,Chennai,abdominal pain,Mild
+2026-10-27 07:08:51,Crocin,paracetamol,500 mg,34,Female,Kolkata,rash,Mild
+2026-10-28 14:02:51,Glycomet,metformin,500 mg,36,Female,Bengaluru,nausea,Moderate
+2026-12-01 22:42:51,Montair,montelukast,10 mg,19,Male,Bengaluru,diarrhoea,Moderate
+2026-10-24 19:49:51,Dolo 650,paracetamol,650 mg,39,Male,Mumbai,pruritus,Mild
+2026-10-18 21:53:51,Glycomet,metformin,500 mg,14,Male,Patna,fatigue,Moderate
+2026-10-28 12:16:51,Voveran,diclofenac,50 mg,50,Male,Mumbai,rash,Mild
+2026-09-30 03:19:51,Montair,montelukast,10 mg,26,Female,Chennai,fatigue,Moderate
+2026-11-12 19:38:51,Thyronorm,levothyroxine,50 mcg,78,Male,Delhi,headache,Mild
+2026-09-28 00:54:51,Telma,telmisartan,40 mg,45,Male,Mumbai,headache,Mild
+2026-10-20 02:36:51,Dolo 650,paracetamol,650 mg,48,Male,Lucknow,dizziness,Severe
+2026-09-21 11:00:51,Thyronorm,levothyroxine,50 mcg,31,Male,Patna,palpitations,Moderate
+2026-11-04 05:26:51,Dolo 650,paracetamol,650 mg,24,Female,Chennai,vomiting,Mild
+2026-10-13 19:29:51,Amlong,amlodipine,5 mg,60,Male,Kolkata,oedema peripheral,Mild
+2026-09-24 15:07:51,Voveran,diclofenac,50 mg,50,Male,Jaipur,abdominal pain,Moderate
+2026-09-22 21:07:51,Montair,montelukast,10 mg,27,Male,Chennai,diarrhoea,Mild
+2026-11-19 09:29:51,Montair,montelukast,10 mg,23,Male,Delhi,palpitations,Mild
+2026-11-13 02:12:51,Telma,telmisartan,40 mg,64,Male,Bengaluru,fatigue,Mild
+2026-11-09 12:06:51,Brufen,ibuprofen,400 mg,78,Male,Kolkata,nausea,Moderate
+2026-11-14 20:19:51,Crocin,paracetamol,500 mg,31,Male,Mumbai,headache,Mild
+2026-10-04 12:31:51,Voveran,diclofenac,50 mg,50,Female,Jaipur,rash,Mild
+2026-11-24 22:33:51,Glycomet,metformin,500 mg,54,Male,Kolkata,alopecia,Mild
+2026-09-07 06:26:51,Cetzine,cetirizine,10 mg,33,Male,Chennai,rash,Mild
+2026-11-03 04:29:51,Atorva,atorvastatin,10 mg,56,Female,Jaipur,nausea,Severe
+2026-12-01 18:16:51,Montair,montelukast,10 mg,29,Female,Delhi,palpitations,Moderate
+2026-11-10 14:17:51,Glycomet,metformin,500 mg,38,Male,Delhi,nausea,Moderate
+2026-10-04 05:35:51,Azithral,azithromycin,500 mg,35,Male,Patna,abdominal pain,Mild
+2026-09-05 05:02:51,Thyronorm,levothyroxine,50 mcg,12,Male,Mumbai,abdominal pain,Mild
+2026-11-01 15:15:51,Dolo 650,paracetamol,650 mg,31,Female,Delhi,vomiting,Mild
+2026-11-01 12:08:51,Crocin,paracetamol,500 mg,71,Male,Lucknow,rash,Mild
+2026-10-11 01:46:51,Thyronorm,levothyroxine,50 mcg,22,Female,Mumbai,palpitations,Mild
+2026-12-02 02:14:51,Telma,telmisartan,40 mg,48,Female,Patna,cough,Mild
+2026-09-12 08:36:51,Crocin,paracetamol,500 mg,44,Male,Bengaluru,pruritus,Severe
+2026-11-13 02:12:51,Telma,telmisartan,40 mg,64,Male,Bengaluru,headache,Mild
+2026-09-22 05:10:51,Thyronorm,levothyroxine,50 mcg,37,Female,Delhi,palpitations,Moderate
+2026-11-26 23:35:51,Montair,montelukast,10 mg,45,Female,Bengaluru,nausea,Mild
+2026-11-02 11:21:51,Azithral,azithromycin,500 mg,61,Male,Mumbai,rash,Moderate
+2026-09-26 07:53:51,Thyronorm,levothyroxine,50 mcg,37,Female,Chennai,weight decreased,Severe
+2026-11-02 20:03:51,Cetzine,cetirizine,10 mg,50,Male,Chennai,dizziness,Mild
+2026-10-25 18:50:51,Telma,telmisartan,40 mg,30,Male,Jaipur,fatigue,Mild
+2026-10-11 17:16:51,Ciplox,ciprofloxacin,500 mg,55,Male,Kolkata,headache,Mild
+2026-10-02 09:21:51,Dolo 650,paracetamol,650 mg,45,Male,Jaipur,nausea,Moderate
+2026-11-26 03:01:51,Cetzine,cetirizine,10 mg,57,Female,Delhi,dizziness,Mild
+2026-10-25 10:09:51,Augmentin,amoxicillin,625 mg,50,Female,Kolkata,rash,Mild
+2026-09-16 20:53:51,Ciplox,ciprofloxacin,500 mg,74,Female,Bengaluru,abdominal pain,Mild
+2026-10-19 17:16:51,Telma,telmisartan,40 mg,38,Male,Chennai,fatigue,Mild
+2026-10-07 20:23:51,Montair,montelukast,10 mg,42,Male,Jaipur,diarrhoea,Mild
+2026-09-29 05:00:51,Thyronorm,levothyroxine,50 mcg,43,Female,Delhi,headache,Mild
+2026-09-06 08:04:51,Amlong,amlodipine,5 mg,42,Male,Bengaluru,fatigue,Moderate
+2026-09-23 01:47:51,Brufen,ibuprofen,400 mg,41,Male,Chennai,fatigue,Moderate
+2026-10-14 07:20:51,Ecosprin,aspirin,75 mg,34,Male,Patna,rash,Mild
+2026-12-03 08:09:51,Amlong,amlodipine,5 mg,38,Female,Mumbai,dizziness,Mild
+2026-09-18 11:55:51,Montair,montelukast,10 mg,52,Female,Kolkata,diarrhoea,Moderate
+2026-09-14 12:17:51,Cetzine,cetirizine,10 mg,39,Male,Mumbai,fatigue,Mild
+2026-11-25 11:19:51,Montair,montelukast,10 mg,30,Female,Mumbai,palpitations,Mild
+2026-11-07 18:24:51,Amlong,amlodipine,5 mg,35,Female,Kolkata,palpitations,Mild
+2026-11-14 19:44:51,Montair,montelukast,10 mg,40,Male,Patna,headache,Mild
+2026-10-30 00:09:51,Brufen,ibuprofen,400 mg,44,Male,Patna,headache,Mild
+2026-10-09 06:01:51,Ciplox,ciprofloxacin,500 mg,15,Female,Kolkata,dizziness,Mild
+2026-11-18 05:00:51,Azithral,azithromycin,500 mg,31,Female,Lucknow,rash,Mild
+2026-11-09 12:06:51,Brufen,ibuprofen,400 mg,78,Male,Kolkata,rash,Moderate
+2026-10-06 14:29:51,Thyronorm,levothyroxine,50 mcg,51,Female,Lucknow,headache,Moderate
+2026-10-12 23:40:51,Ecosprin,aspirin,75 mg,44,Female,Chennai,dizziness,Mild
+2026-09-26 06:47:51,Amlong,amlodipine,5 mg,56,Female,Bengaluru,palpitations,Mild
+2026-09-25 01:12:51,Voveran,diclofenac,50 mg,36,Female,Kolkata,abdominal pain,Moderate
+2026-10-31 02:48:51,Glycomet,metformin,500 mg,65,Male,Lucknow,rash,Moderate
+2026-10-03 16:47:51,Augmentin,amoxicillin,625 mg,26,Female,Lucknow,rash,Mild
+2026-09-25 22:31:51,Glycomet,metformin,500 mg,38,Male,Bengaluru,headache,Moderate
+2026-10-04 02:09:51,Ecosprin,aspirin,75 mg,64,Male,Delhi,rash,Moderate
+2026-10-18 10:15:51,Voveran,diclofenac,50 mg,46,Male,Delhi,rash,Severe
+2026-11-28 07:31:51,Brufen,ibuprofen,400 mg,48,Female,Mumbai,headache,Mild
+2026-09-10 03:37:51,Crocin,paracetamol,500 mg,49,Female,Kolkata,headache,Mild
+2026-10-21 06:36:51,Dolo 650,paracetamol,650 mg,36,Female,Jaipur,rash,Mild
+2026-11-11 23:26:51,Telma,telmisartan,40 mg,68,Male,Patna,cough,Mild
+2026-12-03 22:23:51,Telma,telmisartan,40 mg,63,Male,Lucknow,cough,Mild
+2026-11-16 02:08:51,Dolo 650,paracetamol,650 mg,35,Male,Bengaluru,abdominal pain,Mild
+2026-09-29 17:22:51,Montair,montelukast,10 mg,12,Male,Lucknow,fatigue,Mild
+2026-11-01 17:30:51,Montair,montelukast,10 mg,66,Male,Mumbai,nausea,Mild
+2026-11-25 23:16:51,Brufen,ibuprofen,400 mg,45,Male,Bengaluru,nausea,Moderate
+2026-10-03 18:50:51,Pan 40,pantoprazole,40 mg,42,Male,Patna,dizziness,Mild
+2026-11-13 07:47:51,Ciplox,ciprofloxacin,500 mg,53,Male,Delhi,nausea,Mild
+2026-10-28 11:17:51,Ciplox,ciprofloxacin,500 mg,40,Male,Lucknow,diarrhoea,Moderate
+2026-10-14 02:57:51,Telma,telmisartan,40 mg,40,Female,Chennai,diarrhoea,Mild
+2026-09-23 03:53:51,Glycomet,metformin,500 mg,11,Male,Lucknow,abdominal pain,Mild
+2026-10-04 07:09:51,Glycomet,metformin,500 mg,39,Male,Jaipur,headache,Moderate
+2026-11-03 07:25:51,Telma,telmisartan,40 mg,29,Female,Jaipur,diarrhoea,Moderate
+2026-09-13 12:37:51,Thyronorm,levothyroxine,50 mcg,45,Male,Jaipur,nausea,Mild
+2026-09-09 07:06:51,Pan 40,pantoprazole,40 mg,5,Male,Patna,headache,Mild
+2026-09-09 02:06:51,Montair,montelukast,10 mg,26,Female,Kolkata,headache,Mild
+2026-10-24 21:20:51,Ciplox,ciprofloxacin,500 mg,52,Female,Kolkata,abdominal pain,Moderate
+2026-10-07 00:40:51,Telma,telmisartan,40 mg,40,Female,Chennai,dizziness,Mild
+2026-09-07 05:38:51,Dolo 650,paracetamol,650 mg,46,Male,Jaipur,pruritus,Mild
+2026-10-04 20:02:51,Glycomet,metformin,500 mg,43,Male,Patna,vomiting,Mild
+2026-10-25 09:50:51,Pan 40,pantoprazole,40 mg,49,Male,Chennai,fatigue,Moderate
+2026-10-16 13:22:51,Augmentin,amoxicillin,625 mg,43,Female,Bengaluru,vomiting,Moderate
+2026-12-02 05:52:51,Voveran,diclofenac,50 mg,43,Female,Patna,nausea,Mild
+2026-10-15 09:18:51,Thyronorm,levothyroxine,50 mcg,23,Male,Mumbai,headache,Mild
+2026-09-14 17:58:51,Pan 40,pantoprazole,40 mg,22,Female,Mumbai,nausea,Moderate
+2026-11-07 07:53:51,Glycomet,metformin,500 mg,53,Female,Jaipur,vomiting,Mild
+2026-11-28 10:50:51,Pan 40,pantoprazole,40 mg,14,Female,Chennai,diarrhoea,Mild
+2026-10-27 11:21:51,Amlong,amlodipine,5 mg,37,Female,Kolkata,palpitations,Mild
+2026-10-02 16:09:51,Ciplox,ciprofloxacin,500 mg,58,Male,Lucknow,nausea,Moderate
+2026-12-04 03:51:51,Augmentin,amoxicillin,625 mg,19,Male,Patna,pruritus,Moderate
+2026-11-11 08:48:51,Voveran,diclofenac,50 mg,40,Female,Mumbai,headache,Mild
+2026-09-08 11:53:51,Azithral,azithromycin,500 mg,42,Male,Delhi,diarrhoea,Mild
+2026-11-01 15:03:51,Atorva,atorvastatin,10 mg,37,Female,Lucknow,nausea,Mild
+2026-10-16 14:57:51,Glycomet,metformin,500 mg,59,Male,Bengaluru,vomiting,Moderate
+2026-10-22 11:18:51,Azithral,azithromycin,500 mg,42,Female,Lucknow,vomiting,Mild
+2026-11-12 11:25:51,Ecosprin,aspirin,75 mg,14,Male,Bengaluru,rash,Mild
+2026-11-28 03:35:51,Augmentin,amoxicillin,625 mg,47,Male,Jaipur,pruritus,Severe
+2026-09-09 11:04:51,Crocin,paracetamol,500 mg,49,Female,Jaipur,nausea,Mild
+2026-11-06 11:01:51,Thyronorm,levothyroxine,50 mcg,46,Male,Chennai,dizziness,Mild
+2026-11-01 15:03:51,Atorva,atorvastatin,10 mg,37,Female,Lucknow,myalgia,Mild
+2026-10-18 10:15:51,Voveran,diclofenac,50 mg,46,Male,Delhi,headache,Severe
+2026-11-29 07:17:51,Glycomet,metformin,500 mg,46,Male,Mumbai,alopecia,Mild
+2026-09-25 15:24:51,Augmentin,amoxicillin,625 mg,65,Female,Lucknow,diarrhoea,Moderate
+2026-09-17 19:53:51,Azithral,azithromycin,500 mg,42,Female,Mumbai,abdominal pain,Mild
+2026-11-23 02:50:51,Brufen,ibuprofen,400 mg,34,Female,Patna,abdominal pain,Moderate
+2026-10-03 08:19:51,Augmentin,amoxicillin,625 mg,29,Female,Lucknow,rash,Mild
+2026-10-06 11:40:51,Glycomet,metformin,500 mg,25,Male,Kolkata,nausea,Moderate
+2026-10-12 15:24:51,Augmentin,amoxicillin,625 mg,32,Male,Kolkata,rash,Moderate
+2026-11-25 10:12:51,Brufen,ibuprofen,400 mg,61,Female,Kolkata,headache,Moderate
+2026-10-04 18:42:51,Brufen,ibuprofen,400 mg,31,Female,Kolkata,abdominal pain,Mild
+2026-11-15 14:29:51,Azithral,azithromycin,500 mg,52,Female,Lucknow,fatigue,Severe
+2026-10-16 10:27:51,Glycomet,metformin,500 mg,62,Male,Mumbai,vomiting,Mild
+2026-09-26 18:13:51,Azithral,azithromycin,500 mg,46,Male,Kolkata,nausea,Mild
+2026-12-03 10:06:51,Telma,telmisartan,40 mg,54,Female,Chennai,dizziness,Moderate
+2026-09-28 23:03:51,Dolo 650,paracetamol,650 mg,37,Female,Bengaluru,abdominal pain,Mild
+2026-10-02 18:35:51,Brufen,ibuprofen,400 mg,22,Female,Chennai,headache,Mild
+2026-09-07 19:53:51,Glycomet,metformin,500 mg,34,Male,Jaipur,vomiting,Moderate
+2026-10-05 02:56:51,Cetzine,cetirizine,10 mg,30,Male,Jaipur,dizziness,Mild
+2026-11-03 14:38:51,Azithral,azithromycin,500 mg,55,Male,Delhi,abdominal pain,Mild
+2026-10-19 07:41:51,Brufen,ibuprofen,400 mg,55,Male,Jaipur,headache,Mild
+2026-09-08 17:25:51,Ecosprin,aspirin,75 mg,65,Male,Bengaluru,headache,Mild
+2026-11-19 21:47:51,Montair,montelukast,10 mg,35,Female,Chennai,abdominal pain,Moderate
+2026-10-20 07:24:51,Pan 40,pantoprazole,40 mg,61,Male,Kolkata,rash,Mild
+2026-10-04 14:38:51,Pan 40,pantoprazole,40 mg,62,Female,Chennai,headache,Moderate
+2026-11-18 04:13:51,Crocin,paracetamol,500 mg,56,Male,Chennai,nausea,Moderate
+2026-10-05 09:24:51,Thyronorm,levothyroxine,50 mcg,41,Male,Delhi,fatigue,Mild
+2026-09-13 09:27:51,Voveran,diclofenac,50 mg,47,Male,Jaipur,abdominal pain,Mild
+2026-11-27 11:55:51,Cetzine,cetirizine,10 mg,33,Male,Patna,dizziness,Moderate
+2026-10-09 22:42:51,Pan 40,pantoprazole,40 mg,40,Female,Patna,dizziness,Moderate
+2026-09-26 00:28:51,Telma,telmisartan,40 mg,16,Female,Bengaluru,nausea,Mild
+2026-11-26 12:36:51,Ecosprin,aspirin,75 mg,57,Male,Jaipur,nausea,Mild
+2026-10-09 17:01:51,Amlong,amlodipine,5 mg,34,Male,Delhi,dizziness,Moderate
+2026-11-19 04:07:51,Montair,montelukast,10 mg,30,Male,Delhi,palpitations,Severe
+2026-10-25 18:50:51,Telma,telmisartan,40 mg,30,Male,Jaipur,headache,Mild
+2026-10-14 09:20:51,Telma,telmisartan,40 mg,43,Female,Chennai,fatigue,Moderate
+2026-11-14 03:58:51,Montair,montelukast,10 mg,24,Female,Delhi,palpitations,Moderate
+2026-09-24 14:05:51,Glycomet,metformin,500 mg,47,Female,Lucknow,fatigue,Moderate
+2026-10-04 02:42:51,Atorva,atorvastatin,10 mg,36,Male,Patna,diarrhoea,Mild
+2026-10-15 10:09:51,Pan 40,pantoprazole,40 mg,43,Male,Bengaluru,headache,Mild
+2026-12-03 17:26:51,Voveran,diclofenac,50 mg,61,Male,Chennai,headache,Severe
+2026-10-07 01:13:51,Augmentin,amoxicillin,625 mg,54,Female,Chennai,pruritus,Mild
+2026-11-09 16:29:51,Telma,telmisartan,40 mg,54,Female,Lucknow,cough,Mild
+2026-12-01 22:38:51,Cetzine,cetirizine,10 mg,48,Male,Mumbai,fatigue,Moderate
+2026-09-09 07:06:51,Pan 40,pantoprazole,40 mg,5,Male,Patna,nausea,Mild
+2026-10-25 23:13:51,Thyronorm,levothyroxine,50 mcg,40,Female,Kolkata,fatigue,Mild
+2026-10-17 11:58:51,Montair,montelukast,10 mg,62,Female,Bengaluru,diarrhoea,Moderate
+2026-10-24 17:01:51,Ecosprin,aspirin,75 mg,28,Male,Lucknow,rash,Mild
+2026-11-13 10:03:51,Thyronorm,levothyroxine,50 mcg,24,Male,Chennai,fatigue,Severe
+2026-11-09 16:35:51,Cetzine,cetirizine,10 mg,33,Male,Bengaluru,abdominal pain,Moderate
+2026-11-05 08:45:51,Dolo 650,paracetamol,650 mg,35,Male,Patna,nausea,Moderate
+2026-10-01 13:15:51,Thyronorm,levothyroxine,50 mcg,35,Female,Kolkata,nausea,Moderate
+2026-10-11 10:08:51,Telma,telmisartan,40 mg,35,Male,Patna,fatigue,Mild
+2026-09-07 07:46:51,Brufen,ibuprofen,400 mg,53,Male,Lucknow,vomiting,Severe
+2026-10-10 20:55:51,Glycomet,metformin,500 mg,48,Female,Jaipur,headache,Mild
+2026-11-16 09:31:51,Dolo 650,paracetamol,650 mg,47,Male,Delhi,vomiting,Mild
+2026-09-27 08:30:51,Dolo 650,paracetamol,650 mg,60,Female,Delhi,pruritus,Moderate
+2026-11-10 16:29:51,Montair,montelukast,10 mg,32,Female,Delhi,palpitations,Mild
+2026-12-01 20:42:51,Montair,montelukast,10 mg,18,Male,Delhi,palpitations,Mild
+2026-10-29 17:00:51,Pan 40,pantoprazole,40 mg,20,Male,Delhi,nausea,Mild
+2026-09-26 09:07:51,Crocin,paracetamol,500 mg,22,Female,Mumbai,pruritus,Moderate
+2026-09-13 09:27:51,Voveran,diclofenac,50 mg,47,Male,Jaipur,nausea,Mild
+2026-11-04 14:43:51,Ecosprin,aspirin,75 mg,41,Male,Chennai,rash,Severe
+2026-09-25 05:11:51,Ciplox,ciprofloxacin,500 mg,16,Male,Kolkata,diarrhoea,Moderate
+2026-10-13 01:53:51,Crocin,paracetamol,500 mg,43,Female,Bengaluru,rash,Severe
+2026-12-01 04:56:51,Atorva,atorvastatin,10 mg,48,Female,Bengaluru,diarrhoea,Mild
+2026-10-10 15:42:51,Cetzine,cetirizine,10 mg,41,Male,Chennai,dry mouth,Mild
+2026-09-05 11:49:51,Cetzine,cetirizine,10 mg,59,Male,Mumbai,fatigue,Moderate
+2026-11-15 19:36:51,Telma,telmisartan,40 mg,52,Male,Patna,cough,Mild
+2026-11-11 19:20:51,Ciplox,ciprofloxacin,500 mg,40,Female,Kolkata,nausea,Mild
+2026-11-04 05:26:51,Dolo 650,paracetamol,650 mg,24,Female,Chennai,headache,Mild
+2026-11-09 17:48:51,Glycomet,metformin,500 mg,52,Male,Lucknow,vomiting,Moderate
+2026-11-14 16:18:51,Atorva,atorvastatin,10 mg,48,Female,Patna,diarrhoea,Mild
+2026-11-29 19:09:51,Glycomet,metformin,500 mg,14,Female,Bengaluru,fatigue,Mild
+2026-11-26 13:53:51,Azithral,azithromycin,500 mg,53,Male,Bengaluru,fatigue,Moderate
+2026-09-08 21:01:51,Thyronorm,levothyroxine,50 mcg,27,Male,Kolkata,headache,Moderate
+2026-11-23 12:57:51,Ciplox,ciprofloxacin,500 mg,22,Female,Chennai,diarrhoea,Severe
+2026-10-29 00:40:51,Augmentin,amoxicillin,625 mg,39,Male,Chennai,diarrhoea,Mild
+2026-11-19 15:21:51,Glycomet,metformin,500 mg,60,Male,Delhi,alopecia,Mild
+2026-11-12 13:54:51,Brufen,ibuprofen,400 mg,9,Male,Lucknow,vomiting,Moderate
+2026-11-15 23:41:51,Brufen,ibuprofen,400 mg,31,Female,Lucknow,nausea,Mild
+2026-11-11 01:53:51,Crocin,paracetamol,500 mg,57,Male,Delhi,headache,Moderate
+2026-10-14 09:20:51,Telma,telmisartan,40 mg,43,Female,Chennai,headache,Moderate
+2026-10-22 22:23:51,Ciplox,ciprofloxacin,500 mg,39,Male,Jaipur,fatigue,Moderate
+2026-09-30 09:19:51,Glycomet,metformin,500 mg,42,Male,Patna,fatigue,Mild
+2026-10-17 13:51:51,Telma,telmisartan,40 mg,43,Male,Jaipur,headache,Mild
+2026-11-27 08:26:51,Ciplox,ciprofloxacin,500 mg,26,Male,Chennai,headache,Mild
+2026-11-29 23:21:51,Telma,telmisartan,40 mg,45,Male,Lucknow,cough,Mild
+2026-09-20 13:50:51,Ciplox,ciprofloxacin,500 mg,62,Male,Bengaluru,nausea,Mild
+2026-10-22 03:11:51,Pan 40,pantoprazole,40 mg,60,Male,Patna,diarrhoea,Moderate
+2026-09-21 08:27:51,Brufen,ibuprofen,400 mg,56,Male,Patna,dizziness,Mild
+2026-11-06 00:14:51,Dolo 650,paracetamol,650 mg,78,Female,Bengaluru,fatigue,Mild
+2026-09-09 10:17:51,Brufen,ibuprofen,400 mg,57,Male,Chennai,nausea,Moderate
+2026-11-14 11:44:51,Azithral,azithromycin,500 mg,38,Female,Delhi,abdominal pain,Mild
+2026-11-15 13:38:51,Cetzine,cetirizine,10 mg,47,Female,Mumbai,fatigue,Moderate
+2026-09-18 02:31:51,Thyronorm,levothyroxine,50 mcg,73,Female,Mumbai,insomnia,Mild
+2026-12-04 01:38:51,Montair,montelukast,10 mg,28,Male,Delhi,palpitations,Mild
+2026-11-13 02:55:51,Glycomet,metformin,500 mg,57,Male,Jaipur,alopecia,Mild
+2026-09-07 13:33:51,Ecosprin,aspirin,75 mg,22,Female,Patna,vomiting,Mild
+2026-09-17 18:53:51,Ciplox,ciprofloxacin,500 mg,22,Male,Chennai,nausea,Mild
+2026-09-11 23:20:51,Ciplox,ciprofloxacin,500 mg,59,Male,Lucknow,headache,Mild
+2026-10-14 17:37:51,Dolo 650,paracetamol,650 mg,60,Female,Lucknow,pruritus,Moderate
+2026-11-01 15:24:51,Cetzine,cetirizine,10 mg,60,Male,Jaipur,headache,Mild
+2026-11-16 05:23:51,Thyronorm,levothyroxine,50 mcg,49,Male,Jaipur,insomnia,Mild
+2026-10-14 21:57:51,Azithral,azithromycin,500 mg,33,Female,Kolkata,rash,Moderate
+2026-09-20 05:44:51,Brufen,ibuprofen,400 mg,9,Female,Mumbai,nausea,Mild
+2026-10-03 15:18:51,Augmentin,amoxicillin,625 mg,42,Female,Kolkata,rash,Severe
+2026-09-18 04:55:51,Brufen,ibuprofen,400 mg,56,Male,Jaipur,abdominal pain,Mild
+2026-10-10 20:55:51,Glycomet,metformin,500 mg,48,Female,Jaipur,fatigue,Mild
+2026-11-20 06:11:51,Brufen,ibuprofen,400 mg,43,Female,Lucknow,nausea,Moderate
+2026-09-24 13:14:51,Glycomet,metformin,500 mg,50,Female,Delhi,vomiting,Mild
+2026-10-26 16:44:51,Telma,telmisartan,40 mg,46,Female,Kolkata,dizziness,Mild
+2026-10-13 13:11:51,Azithral,azithromycin,500 mg,26,Male,Chennai,diarrhoea,Mild
+2026-11-02 02:47:51,Montair,montelukast,10 mg,58,Female,Kolkata,abdominal pain,Mild
+2026-11-14 09:51:51,Amlong,amlodipine,5 mg,52,Female,Patna,dizziness,Mild
+2026-09-05 00:39:51,Telma,telmisartan,40 mg,49,Female,Bengaluru,headache,Mild
+2026-09-28 18:34:51,Ecosprin,aspirin,75 mg,33,Male,Lucknow,dizziness,Moderate
+2026-10-27 01:19:51,Telma,telmisartan,40 mg,52,Male,Lucknow,headache,Severe
+2026-10-30 04:21:51,Glycomet,metformin,500 mg,40,Male,Bengaluru,vomiting,Severe
+2026-11-25 10:56:51,Augmentin,amoxicillin,625 mg,43,Male,Kolkata,vomiting,Moderate
+2026-10-17 01:57:51,Amlong,amlodipine,5 mg,50,Female,Chennai,dizziness,Mild
+2026-10-08 11:37:51,Cetzine,cetirizine,10 mg,39,Male,Bengaluru,fatigue,Mild
+2026-10-03 20:44:51,Azithral,azithromycin,500 mg,51,Female,Chennai,dizziness,Mild
+2026-09-08 21:01:51,Thyronorm,levothyroxine,50 mcg,27,Male,Kolkata,insomnia,Moderate
+2026-10-07 00:40:51,Telma,telmisartan,40 mg,40,Female,Chennai,headache,Mild
+2026-09-24 11:53:51,Azithral,azithromycin,500 mg,33,Male,Lucknow,rash,Mild
+2026-10-28 17:10:51,Atorva,atorvastatin,10 mg,48,Female,Kolkata,fatigue,Mild
+2026-10-09 17:01:51,Amlong,amlodipine,5 mg,34,Male,Delhi,nausea,Moderate
+2026-10-29 18:25:51,Augmentin,amoxicillin,625 mg,57,Female,Kolkata,rash,Moderate
+2026-09-05 21:47:51,Cetzine,cetirizine,10 mg,72,Male,Kolkata,dizziness,Severe
+2026-10-01 11:59:51,Montair,montelukast,10 mg,33,Female,Bengaluru,nausea,Mild
+2026-10-26 12:27:51,Brufen,ibuprofen,400 mg,19,Female,Patna,dizziness,Mild
+2026-09-17 03:14:51,Ciplox,ciprofloxacin,500 mg,42,Male,Patna,nausea,Moderate
+2026-09-28 01:06:51,Azithral,azithromycin,500 mg,52,Male,Jaipur,vomiting,Mild
+2026-11-24 10:12:51,Ciplox,ciprofloxacin,500 mg,37,Male,Jaipur,fatigue,Mild
+2026-10-18 18:35:51,Dolo 650,paracetamol,650 mg,31,Male,Mumbai,vomiting,Mild
+2026-09-07 14:20:51,Montair,montelukast,10 mg,35,Female,Mumbai,abdominal pain,Mild
+2026-11-26 23:35:51,Montair,montelukast,10 mg,45,Female,Bengaluru,fatigue,Mild
+2026-09-25 22:19:51,Dolo 650,paracetamol,650 mg,86,Male,Chennai,nausea,Mild
+2026-10-23 15:04:51,Cetzine,cetirizine,10 mg,37,Female,Jaipur,headache,Mild
+2026-09-19 08:08:51,Telma,telmisartan,40 mg,51,Male,Lucknow,fatigue,Mild
+2026-09-12 15:56:51,Ciplox,ciprofloxacin,500 mg,52,Female,Delhi,nausea,Mild
+2026-10-23 11:55:51,Cetzine,cetirizine,10 mg,19,Female,Patna,headache,Mild
+2026-09-13 10:43:51,Atorva,atorvastatin,10 mg,21,Male,Chennai,nausea,Mild
+2026-09-07 14:24:51,Crocin,paracetamol,500 mg,61,Female,Patna,vomiting,Mild
+2026-11-06 05:54:51,Azithral,azithromycin,500 mg,45,Male,Mumbai,rash,Mild
+2026-11-19 00:56:51,Pan 40,pantoprazole,40 mg,56,Male,Mumbai,dizziness,Mild
+2026-11-21 15:10:51,Crocin,paracetamol,500 mg,44,Male,Delhi,nausea,Mild
+2026-09-19 10:19:51,Pan 40,pantoprazole,40 mg,37,Female,Lucknow,rash,Mild
+2026-10-30 07:37:51,Telma,telmisartan,40 mg,54,Female,Delhi,dizziness,Moderate
+2026-11-28 14:33:51,Ciplox,ciprofloxacin,500 mg,45,Female,Jaipur,insomnia,Mild
+2026-11-29 15:57:51,Brufen,ibuprofen,400 mg,40,Male,Chennai,headache,Mild
+2026-11-30 12:36:51,Augmentin,amoxicillin,625 mg,12,Male,Chennai,diarrhoea,Mild
+2026-09-23 08:07:51,Ecosprin,aspirin,75 mg,35,Female,Delhi,abdominal pain,Moderate
+2026-10-19 15:31:51,Atorva,atorvastatin,10 mg,28,Male,Kolkata,dizziness,Mild
+2026-10-12 16:30:51,Glycomet,metformin,500 mg,52,Female,Mumbai,fatigue,Severe
+2026-10-23 22:36:51,Augmentin,amoxicillin,625 mg,63,Female,Mumbai,nausea,Mild
+2026-11-18 04:13:51,Crocin,paracetamol,500 mg,56,Male,Chennai,headache,Moderate
+2026-09-19 23:51:51,Ecosprin,aspirin,75 mg,41,Female,Lucknow,rash,Mild
+2026-10-28 23:34:51,Pan 40,pantoprazole,40 mg,42,Male,Chennai,diarrhoea,Mild
+2026-10-10 17:03:51,Thyronorm,levothyroxine,50 mcg,45,Male,Delhi,palpitations,Moderate
+2026-09-23 01:47:51,Brufen,ibuprofen,400 mg,41,Male,Chennai,dizziness,Moderate
+2026-09-09 10:23:51,Atorva,atorvastatin,10 mg,51,Male,Lucknow,headache,Moderate
+2026-11-29 23:28:51,Pan 40,pantoprazole,40 mg,14,Female,Lucknow,diarrhoea,Moderate
+2026-11-19 11:52:51,Montair,montelukast,10 mg,24,Female,Delhi,palpitations,Moderate
+2026-11-16 02:08:51,Dolo 650,paracetamol,650 mg,35,Male,Bengaluru,rash,Mild
+2026-10-14 21:57:51,Azithral,azithromycin,500 mg,33,Female,Kolkata,nausea,Moderate
+2026-10-02 16:09:51,Ciplox,ciprofloxacin,500 mg,58,Male,Lucknow,insomnia,Moderate
+2026-09-15 13:33:51,Ecosprin,aspirin,75 mg,31,Female,Jaipur,abdominal pain,Mild
+2026-10-20 01:08:51,Augmentin,amoxicillin,625 mg,51,Male,Jaipur,diarrhoea,Severe
+2026-10-17 01:57:51,Amlong,amlodipine,5 mg,50,Female,Chennai,fatigue,Mild
+2026-10-20 07:24:51,Pan 40,pantoprazole,40 mg,61,Male,Kolkata,abdominal pain,Mild
+2026-10-13 13:03:51,Amlong,amlodipine,5 mg,26,Male,Chennai,oedema peripheral,Moderate
+2026-11-25 23:58:51,Brufen,ibuprofen,400 mg,51,Female,Bengaluru,vomiting,Mild
+2026-11-22 13:03:51,Amlong,amlodipine,5 mg,44,Male,Kolkata,dizziness,Mild
+2026-10-03 23:20:51,Voveran,diclofenac,50 mg,47,Male,Delhi,abdominal pain,Mild
+2026-09-17 18:28:51,Dolo 650,paracetamol,650 mg,29,Female,Kolkata,abdominal pain,Mild
+2026-10-14 00:39:51,Ecosprin,aspirin,75 mg,43,Female,Kolkata,rash,Mild
+2026-10-19 17:16:51,Telma,telmisartan,40 mg,38,Male,Chennai,dizziness,Mild
+2026-11-08 03:25:51,Azithral,azithromycin,500 mg,32,Male,Bengaluru,abdominal pain,Severe
+2026-10-19 05:05:51,Azithral,azithromycin,500 mg,38,Female,Mumbai,abdominal pain,Mild
+2026-09-14 03:06:51,Brufen,ibuprofen,400 mg,29,Male,Jaipur,abdominal pain,Severe
+2026-10-19 17:16:51,Telma,telmisartan,40 mg,38,Male,Chennai,headache,Mild
+2026-11-26 12:36:51,Ecosprin,aspirin,75 mg,57,Male,Jaipur,headache,Mild
+2026-09-28 21:10:51,Augmentin,amoxicillin,625 mg,58,Male,Jaipur,dizziness,Mild
+2026-11-08 03:05:51,Ecosprin,aspirin,75 mg,27,Female,Mumbai,dizziness,Mild
+2026-11-13 02:12:51,Telma,telmisartan,40 mg,64,Male,Bengaluru,dizziness,Mild
+2026-11-25 03:37:51,Montair,montelukast,10 mg,48,Male,Patna,nausea,Mild
+2026-09-12 04:02:51,Voveran,diclofenac,50 mg,41,Female,Jaipur,rash,Severe
+2026-11-29 05:04:51,Augmentin,amoxicillin,625 mg,30,Male,Lucknow,rash,Moderate
+2026-11-10 05:03:51,Glycomet,metformin,500 mg,64,Male,Mumbai,nausea,Mild
+2026-10-22 00:07:51,Ciplox,ciprofloxacin,500 mg,57,Female,Delhi,dizziness,Moderate
+2026-09-28 10:06:51,Thyronorm,levothyroxine,50 mcg,62,Male,Patna,abdominal pain,Mild
+2026-11-24 16:04:51,Crocin,paracetamol,500 mg,6,Female,Delhi,pruritus,Moderate
+2026-10-23 22:09:51,Brufen,ibuprofen,400 mg,47,Male,Kolkata,nausea,Severe
+2026-10-19 15:27:51,Telma,telmisartan,40 mg,38,Female,Patna,dizziness,Mild
+2026-11-06 12:14:51,Brufen,ibuprofen,400 mg,43,Male,Chennai,nausea,Mild
+2026-11-06 10:01:51,Amlong,amlodipine,5 mg,20,Male,Bengaluru,palpitations,Mild
+2026-09-28 13:10:51,Atorva,atorvastatin,10 mg,43,Male,Kolkata,fatigue,Mild
+2026-09-12 16:43:51,Glycomet,metformin,500 mg,44,Female,Patna,headache,Mild
+2026-11-20 18:29:51,Amlong,amlodipine,5 mg,27,Male,Delhi,dizziness,Moderate
+2026-10-04 05:35:51,Azithral,azithromycin,500 mg,35,Male,Patna,fatigue,Mild
+2026-09-07 14:20:51,Montair,montelukast,10 mg,35,Female,Mumbai,diarrhoea,Mild
+2026-10-06 22:49:51,Ecosprin,aspirin,75 mg,5,Male,Bengaluru,nausea,Moderate
+2026-11-27 23:09:51,Telma,telmisartan,40 mg,68,Male,Patna,cough,Mild
+2026-11-15 16:07:51,Thyronorm,levothyroxine,50 mcg,45,Male,Chennai,weight decreased,Severe
+2026-09-26 00:28:51,Telma,telmisartan,40 mg,16,Female,Bengaluru,fatigue,Mild
+2026-10-08 03:20:51,Dolo 650,paracetamol,650 mg,32,Female,Mumbai,headache,Mild
+2026-11-18 23:26:51,Thyronorm,levothyroxine,50 mcg,31,Female,Delhi,rash,Mild
+2026-09-25 10:57:51,Voveran,diclofenac,50 mg,49,Female,Delhi,headache,Moderate
+2026-11-21 17:19:51,Crocin,paracetamol,500 mg,29,Male,Delhi,rash,Mild
+2026-11-18 05:28:51,Pan 40,pantoprazole,40 mg,21,Male,Chennai,headache,Mild
+2026-10-23 15:10:51,Ecosprin,aspirin,75 mg,46,Female,Mumbai,rash,Moderate
+2026-11-10 11:22:51,Telma,telmisartan,40 mg,34,Male,Kolkata,headache,Mild
+2026-09-07 14:24:51,Crocin,paracetamol,500 mg,61,Female,Patna,nausea,Mild
+2026-11-13 12:43:51,Glycomet,metformin,500 mg,5,Female,Delhi,dizziness,Moderate
+2026-11-25 15:46:51,Telma,telmisartan,40 mg,69,Female,Patna,cough,Mild
+2026-09-24 11:53:51,Azithral,azithromycin,500 mg,33,Male,Lucknow,abdominal pain,Mild
+2026-10-28 00:38:51,Cetzine,cetirizine,10 mg,56,Male,Delhi,dry mouth,Mild
+2026-11-13 08:40:51,Ecosprin,aspirin,75 mg,47,Male,Chennai,nausea,Moderate
+2026-11-13 18:19:51,Crocin,paracetamol,500 mg,44,Female,Jaipur,vomiting,Moderate
+2026-09-27 03:24:51,Telma,telmisartan,40 mg,25,Female,Lucknow,diarrhoea,Mild
+2026-09-10 17:33:51,Telma,telmisartan,40 mg,43,Female,Jaipur,headache,Mild
+2026-10-08 11:37:51,Cetzine,cetirizine,10 mg,39,Male,Bengaluru,headache,Mild
+2026-09-17 03:14:51,Ciplox,ciprofloxacin,500 mg,42,Male,Patna,headache,Moderate
+2026-09-12 07:17:51,Azithral,azithromycin,500 mg,64,Male,Lucknow,nausea,Mild
+2026-09-09 10:17:51,Brufen,ibuprofen,400 mg,57,Male,Chennai,headache,Moderate
+2026-11-12 18:58:51,Telma,telmisartan,40 mg,53,Female,Delhi,headache,Moderate
+2026-09-19 20:52:51,Amlong,amlodipine,5 mg,38,Female,Chennai,fatigue,Mild
+2026-11-01 03:43:51,Amlong,amlodipine,5 mg,39,Female,Lucknow,rash,Mild
+2026-09-18 10:22:51,Glycomet,metformin,500 mg,29,Male,Mumbai,fatigue,Mild
+2026-09-14 17:58:51,Pan 40,pantoprazole,40 mg,22,Female,Mumbai,diarrhoea,Moderate
+2026-10-28 01:36:51,Dolo 650,paracetamol,650 mg,33,Female,Jaipur,vomiting,Moderate
+2026-09-24 13:14:51,Glycomet,metformin,500 mg,50,Female,Delhi,nausea,Mild
+2026-09-16 00:31:51,Dolo 650,paracetamol,650 mg,55,Male,Lucknow,nausea,Moderate
+2026-09-18 09:24:51,Azithral,azithromycin,500 mg,57,Female,Jaipur,dizziness,Moderate
+2026-10-29 01:37:51,Cetzine,cetirizine,10 mg,58,Male,Chennai,headache,Moderate
+2026-11-19 00:56:51,Pan 40,pantoprazole,40 mg,56,Male,Mumbai,headache,Mild
+2026-09-20 13:52:51,Glycomet,metformin,500 mg,61,Female,Patna,fatigue,Mild
+2026-11-08 03:25:51,Azithral,azithromycin,500 mg,32,Male,Bengaluru,rash,Severe
+2026-09-21 04:36:51,Dolo 650,paracetamol,650 mg,63,Female,Bengaluru,rash,Moderate
+2026-10-30 18:29:51,Ecosprin,aspirin,75 mg,76,Male,Delhi,rash,Mild
+2026-09-15 15:57:51,Telma,telmisartan,40 mg,59,Female,Delhi,diarrhoea,Mild
+2026-09-10 23:41:51,Cetzine,cetirizine,10 mg,60,Male,Bengaluru,headache,Mild
+2026-11-12 04:58:51,Atorva,atorvastatin,10 mg,37,Male,Delhi,nausea,Moderate
+2026-11-14 14:57:51,Montair,montelukast,10 mg,60,Male,Jaipur,diarrhoea,Mild
+2026-10-03 08:19:51,Augmentin,amoxicillin,625 mg,29,Female,Lucknow,pruritus,Mild
+2026-09-15 17:22:51,Brufen,ibuprofen,400 mg,49,Female,Kolkata,nausea,Moderate
+2026-10-13 22:16:51,Pan 40,pantoprazole,40 mg,44,Male,Bengaluru,nausea,Mild
+2026-09-05 21:47:51,Cetzine,cetirizine,10 mg,72,Male,Kolkata,nausea,Severe
+2026-11-16 22:25:51,Thyronorm,levothyroxine,50 mcg,39,Female,Jaipur,abdominal pain,Mild
+2026-11-01 19:42:51,Pan 40,pantoprazole,40 mg,39,Male,Kolkata,diarrhoea,Moderate
+2026-09-23 08:07:51,Ecosprin,aspirin,75 mg,35,Female,Delhi,rash,Moderate
+2026-11-30 06:54:51,Thyronorm,levothyroxine,50 mcg,18,Female,Lucknow,weight decreased,Severe
+2026-11-25 14:15:51,Telma,telmisartan,40 mg,64,Male,Patna,cough,Mild
+2026-11-25 23:16:51,Brufen,ibuprofen,400 mg,45,Male,Bengaluru,abdominal pain,Moderate
+2026-10-26 05:49:51,Telma,telmisartan,40 mg,29,Female,Jaipur,diarrhoea,Mild
+2026-09-26 22:55:51,Glycomet,metformin,500 mg,48,Male,Patna,fatigue,Severe
+2026-11-30 15:56:51,Telma,telmisartan,40 mg,45,Female,Bengaluru,dizziness,Mild
+2026-10-11 03:46:51,Ciplox,ciprofloxacin,500 mg,53,Male,Delhi,dizziness,Mild
+2026-09-13 08:59:51,Montair,montelukast,10 mg,46,Male,Jaipur,abdominal pain,Moderate
+2026-11-12 13:08:51,Montair,montelukast,10 mg,23,Male,Delhi,palpitations,Moderate
+2026-10-22 09:07:51,Brufen,ibuprofen,400 mg,17,Female,Patna,dizziness,Moderate
+2026-10-03 15:18:51,Augmentin,amoxicillin,625 mg,42,Female,Kolkata,nausea,Severe
+2026-11-24 18:31:51,Telma,telmisartan,40 mg,41,Female,Patna,cough,Mild
+2026-11-22 07:19:51,Ecosprin,aspirin,75 mg,34,Male,Jaipur,abdominal pain,Mild
+2026-11-22 06:44:51,Brufen,ibuprofen,400 mg,29,Female,Bengaluru,vomiting,Mild
+2026-11-22 16:52:51,Thyronorm,levothyroxine,50 mcg,41,Male,Delhi,nausea,Moderate
+2026-10-17 00:09:51,Glycomet,metformin,500 mg,64,Female,Patna,nausea,Moderate
+2026-10-21 21:05:51,Dolo 650,paracetamol,650 mg,14,Female,Kolkata,vomiting,Mild
+2026-09-07 14:20:51,Montair,montelukast,10 mg,35,Female,Mumbai,nausea,Mild
+2026-10-24 01:20:51,Brufen,ibuprofen,400 mg,43,Male,Kolkata,nausea,Mild
+2026-10-25 14:27:51,Ciplox,ciprofloxacin,500 mg,46,Male,Jaipur,abdominal pain,Mild
+2026-11-30 12:51:51,Crocin,paracetamol,500 mg,48,Female,Kolkata,pruritus,Moderate
+2026-11-23 20:11:51,Montair,montelukast,10 mg,16,Female,Mumbai,palpitations,Mild
+2026-09-26 22:55:51,Glycomet,metformin,500 mg,48,Male,Patna,diarrhoea,Severe
+2026-11-30 18:47:51,Voveran,diclofenac,50 mg,32,Male,Jaipur,dizziness,Mild
+2026-11-16 04:31:51,Telma,telmisartan,40 mg,69,Female,Lucknow,cough,Moderate
+2026-09-26 16:30:51,Glycomet,metformin,500 mg,59,Male,Bengaluru,vomiting,Moderate
+2026-10-16 05:48:51,Ecosprin,aspirin,75 mg,28,Female,Lucknow,nausea,Moderate
+2026-10-16 05:20:51,Amlong,amlodipine,5 mg,38,Male,Jaipur,palpitations,Mild
+2026-11-13 10:23:51,Montair,montelukast,10 mg,16,Male,Delhi,palpitations,Severe
+2026-11-22 07:19:51,Ecosprin,aspirin,75 mg,34,Male,Jaipur,nausea,Mild
+2026-12-01 14:40:51,Glycomet,metformin,500 mg,54,Male,Delhi,nausea,Moderate
+2026-11-22 04:38:51,Telma,telmisartan,40 mg,70,Female,Lucknow,cough,Mild
+2026-10-03 16:47:51,Augmentin,amoxicillin,625 mg,26,Female,Lucknow,diarrhoea,Mild
+2026-10-05 09:24:51,Thyronorm,levothyroxine,50 mcg,41,Male,Delhi,weight decreased,Mild
+2026-11-24 19:10:51,Glycomet,metformin,500 mg,64,Female,Chennai,alopecia,Moderate
+2026-10-09 19:24:51,Montair,montelukast,10 mg,50,Male,Mumbai,diarrhoea,Mild
+2026-11-06 00:14:51,Dolo 650,paracetamol,650 mg,78,Female,Bengaluru,headache,Mild
+2026-11-15 15:49:51,Telma,telmisartan,40 mg,55,Male,Patna,cough,Mild
+2026-09-07 02:47:51,Ecosprin,aspirin,75 mg,44,Male,Chennai,rash,Mild
+2026-09-17 19:53:51,Azithral,azithromycin,500 mg,42,Female,Mumbai,nausea,Mild
+2026-10-29 00:40:51,Augmentin,amoxicillin,625 mg,39,Male,Chennai,vomiting,Mild
+2026-09-30 21:04:51,Montair,montelukast,10 mg,43,Female,Mumbai,abdominal pain,Mild
+2026-11-13 03:53:51,Montair,montelukast,10 mg,20,Male,Mumbai,palpitations,Mild
+2026-09-19 08:11:51,Azithral,azithromycin,500 mg,33,Male,Bengaluru,diarrhoea,Mild
+2026-10-15 02:44:51,Augmentin,amoxicillin,625 mg,28,Female,Chennai,fatigue,Mild
+2026-11-28 13:03:51,Crocin,paracetamol,500 mg,21,Female,Jaipur,nausea,Mild
+2026-10-16 05:20:51,Amlong,amlodipine,5 mg,38,Male,Jaipur,fatigue,Mild
+2026-10-06 02:42:51,Voveran,diclofenac,50 mg,57,Female,Delhi,headache,Mild
+2026-12-03 23:51:51,Glycomet,metformin,500 mg,45,Male,Delhi,alopecia,Mild
+2026-09-26 22:39:51,Augmentin,amoxicillin,625 mg,39,Female,Delhi,rash,Mild
+2026-11-25 10:56:51,Augmentin,amoxicillin,625 mg,43,Male,Kolkata,nausea,Moderate
+2026-11-25 12:01:51,Telma,telmisartan,40 mg,58,Male,Kolkata,fatigue,Mild
+2026-10-18 18:16:51,Pan 40,pantoprazole,40 mg,35,Male,Jaipur,headache,Moderate
+2026-11-11 01:53:51,Crocin,paracetamol,500 mg,57,Male,Delhi,vomiting,Moderate
+2026-11-25 10:56:51,Augmentin,amoxicillin,625 mg,43,Male,Kolkata,rash,Moderate
+2026-10-28 14:02:51,Glycomet,metformin,500 mg,36,Female,Bengaluru,abdominal pain,Moderate
+2026-09-12 08:01:51,Brufen,ibuprofen,400 mg,31,Female,Jaipur,vomiting,Mild
+2026-11-24 03:12:51,Dolo 650,paracetamol,650 mg,23,Male,Jaipur,rash,Mild
+2026-11-13 07:47:51,Ciplox,ciprofloxacin,500 mg,53,Male,Delhi,fatigue,Mild
+2026-11-27 04:45:51,Crocin,paracetamol,500 mg,53,Male,Mumbai,headache,Moderate
+2026-10-05 11:48:51,Telma,telmisartan,40 mg,21,Female,Lucknow,fatigue,Mild
+2026-11-25 10:12:51,Brufen,ibuprofen,400 mg,61,Female,Kolkata,dizziness,Moderate
+2026-10-19 08:39:51,Azithral,azithromycin,500 mg,56,Female,Mumbai,vomiting,Moderate
+2026-10-24 01:35:51,Ecosprin,aspirin,75 mg,22,Male,Bengaluru,fatigue,Mild
+2026-11-30 11:12:51,Brufen,ibuprofen,400 mg,53,Male,Lucknow,headache,Mild
+2026-10-17 07:39:51,Montair,montelukast,10 mg,44,Female,Jaipur,diarrhoea,Moderate
+2026-10-10 02:00:51,Thyronorm,levothyroxine,50 mcg,38,Male,Patna,rash,Mild
+2026-09-05 22:00:51,Ciplox,ciprofloxacin,500 mg,48,Male,Bengaluru,dizziness,Mild
+2026-11-18 01:30:51,Telma,telmisartan,40 mg,51,Female,Lucknow,cough,Mild
+2026-09-19 19:08:51,Telma,telmisartan,40 mg,30,Male,Lucknow,fatigue,Mild
+2026-10-15 10:09:51,Pan 40,pantoprazole,40 mg,43,Male,Bengaluru,dizziness,Mild
+2026-11-07 15:33:51,Ecosprin,aspirin,75 mg,58,Male,Bengaluru,rash,Mild
+2026-09-23 22:49:51,Montair,montelukast,10 mg,39,Female,Jaipur,abdominal pain,Mild
+2026-11-30 02:59:51,Amlong,amlodipine,5 mg,35,Female,Bengaluru,nausea,Severe
+2026-10-30 00:09:51,Brufen,ibuprofen,400 mg,44,Male,Patna,abdominal pain,Mild
+2026-12-01 22:38:51,Cetzine,cetirizine,10 mg,48,Male,Mumbai,rash,Moderate
+2026-10-16 05:48:51,Ecosprin,aspirin,75 mg,28,Female,Lucknow,vomiting,Moderate
+2026-10-17 13:17:51,Atorva,atorvastatin,10 mg,65,Female,Chennai,diarrhoea,Mild
+2026-09-15 13:33:51,Ecosprin,aspirin,75 mg,31,Female,Jaipur,dizziness,Mild
+2026-09-08 10:15:51,Brufen,ibuprofen,400 mg,56,Female,Lucknow,dizziness,Mild
+2026-09-14 12:52:51,Atorva,atorvastatin,10 mg,45,Female,Patna,fatigue,Moderate
+2026-11-11 15:09:51,Glycomet,metformin,500 mg,51,Female,Jaipur,alopecia,Mild
+2026-11-22 09:31:51,Montair,montelukast,10 mg,30,Male,Delhi,palpitations,Mild
+2026-11-26 05:08:51,Glycomet,metformin,500 mg,56,Female,Delhi,alopecia,Mild
+2026-10-09 03:37:51,Ciplox,ciprofloxacin,500 mg,16,Male,Bengaluru,headache,Severe
+2026-11-11 13:45:51,Montair,montelukast,10 mg,17,Male,Delhi,palpitations,Mild
+2026-11-14 16:18:51,Atorva,atorvastatin,10 mg,48,Female,Patna,abdominal pain,Mild
+2026-10-18 18:16:51,Pan 40,pantoprazole,40 mg,35,Male,Jaipur,diarrhoea,Moderate
+2026-11-29 15:57:51,Brufen,ibuprofen,400 mg,40,Male,Chennai,dizziness,Mild
+2026-10-29 01:37:51,Cetzine,cetirizine,10 mg,58,Male,Chennai,somnolence,Moderate
+2026-10-15 02:44:51,Augmentin,amoxicillin,625 mg,28,Female,Chennai,vomiting,Mild
+2026-09-07 13:33:51,Ecosprin,aspirin,75 mg,22,Female,Patna,nausea,Mild
+2026-11-08 03:05:51,Ecosprin,aspirin,75 mg,27,Female,Mumbai,nausea,Mild
+2026-11-15 10:43:51,Glycomet,metformin,500 mg,56,Male,Delhi,alopecia,Mild
+2026-10-01 13:11:51,Glycomet,metformin,500 mg,40,Female,Jaipur,abdominal pain,Mild
+2026-11-27 11:55:51,Cetzine,cetirizine,10 mg,33,Male,Patna,headache,Moderate
+2026-10-08 11:37:51,Cetzine,cetirizine,10 mg,39,Male,Bengaluru,abdominal pain,Mild
+2026-10-17 14:25:51,Crocin,paracetamol,500 mg,58,Female,Patna,pruritus,Mild
+2026-11-24 04:05:51,Azithral,azithromycin,500 mg,37,Male,Bengaluru,vomiting,Mild
+2026-10-22 18:41:51,Pan 40,pantoprazole,40 mg,51,Male,Lucknow,dizziness,Mild
+2026-12-04 08:54:51,Montair,montelukast,10 mg,28,Male,Mumbai,palpitations,Moderate
+2026-10-23 09:42:51,Ciplox,ciprofloxacin,500 mg,51,Male,Jaipur,insomnia,Moderate
+2026-10-07 20:23:51,Montair,montelukast,10 mg,42,Male,Jaipur,headache,Mild
+2026-10-31 08:46:51,Montair,montelukast,10 mg,58,Male,Lucknow,headache,Mild
+2026-10-01 10:09:51,Thyronorm,levothyroxine,50 mcg,68,Female,Mumbai,dizziness,Moderate
+2026-10-07 17:42:51,Voveran,diclofenac,50 mg,49,Female,Kolkata,abdominal pain,Mild
+2026-11-22 10:55:51,Augmentin,amoxicillin,625 mg,60,Female,Delhi,nausea,Mild
+2026-10-19 03:07:51,Glycomet,metformin,500 mg,19,Female,Patna,dizziness,Mild
+2026-11-17 13:26:51,Telma,telmisartan,40 mg,57,Female,Lucknow,cough,Mild
+2026-10-28 10:03:51,Azithral,azithromycin,500 mg,25,Male,Delhi,nausea,Mild
+2026-11-16 07:56:51,Telma,telmisartan,40 mg,45,Female,Lucknow,cough,Mild
+2026-09-11 17:39:51,Brufen,ibuprofen,400 mg,42,Male,Delhi,rash,Moderate
+2026-09-14 05:43:51,Ciplox,ciprofloxacin,500 mg,38,Female,Mumbai,nausea,Moderate
+2026-11-26 13:53:51,Azithral,azithromycin,500 mg,53,Male,Bengaluru,rash,Moderate
+2026-10-05 15:47:51,Brufen,ibuprofen,400 mg,65,Female,Bengaluru,abdominal pain,Mild
+2026-10-27 14:26:51,Cetzine,cetirizine,10 mg,35,Male,Patna,dry mouth,Moderate
+2026-09-26 15:13:51,Thyronorm,levothyroxine,50 mcg,67,Female,Jaipur,rash,Mild
+2026-12-02 09:58:51,Crocin,paracetamol,500 mg,71,Female,Jaipur,dizziness,Moderate
+2026-11-26 12:09:51,Ecosprin,aspirin,75 mg,55,Male,Delhi,rash,Mild
+2026-10-08 03:45:51,Voveran,diclofenac,50 mg,38,Female,Lucknow,dizziness,Mild
+2026-10-27 07:08:51,Crocin,paracetamol,500 mg,34,Female,Kolkata,vomiting,Mild
+2026-10-11 06:21:51,Cetzine,cetirizine,10 mg,25,Female,Bengaluru,fatigue,Mild
+2026-10-19 03:07:51,Glycomet,metformin,500 mg,19,Female,Patna,fatigue,Mild
+2026-11-19 00:56:51,Pan 40,pantoprazole,40 mg,56,Male,Mumbai,diarrhoea,Mild
+2026-10-07 04:12:51,Atorva,atorvastatin,10 mg,25,Male,Chennai,rash,Mild
+2026-11-14 14:57:51,Montair,montelukast,10 mg,60,Male,Jaipur,abdominal pain,Mild
+2026-10-12 09:51:51,Brufen,ibuprofen,400 mg,50,Female,Mumbai,rash,Moderate
+2026-09-08 15:40:51,Crocin,paracetamol,500 mg,42,Female,Mumbai,pruritus,Mild
+2026-09-22 19:08:51,Atorva,atorvastatin,10 mg,77,Male,Mumbai,fatigue,Severe
+2026-10-23 22:25:51,Cetzine,cetirizine,10 mg,57,Female,Jaipur,fatigue,Moderate
+2026-11-13 12:13:51,Telma,telmisartan,40 mg,32,Male,Kolkata,abdominal pain,Mild
+2026-09-13 18:03:51,Telma,telmisartan,40 mg,38,Male,Patna,fatigue,Moderate
+2026-11-15 09:53:51,Brufen,ibuprofen,400 mg,33,Male,Kolkata,dizziness,Mild
+2026-10-20 17:14:51,Crocin,paracetamol,500 mg,63,Male,Lucknow,vomiting,Mild
+2026-10-01 15:24:51,Voveran,diclofenac,50 mg,60,Female,Kolkata,dizziness,Mild
+2026-11-10 05:03:51,Glycomet,metformin,500 mg,64,Male,Mumbai,dizziness,Mild
+2026-10-22 09:07:51,Brufen,ibuprofen,400 mg,17,Female,Patna,vomiting,Moderate
+2026-10-26 06:12:51,Glycomet,metformin,500 mg,62,Male,Delhi,abdominal pain,Moderate
+2026-10-18 14:32:51,Amlong,amlodipine,5 mg,57,Female,Bengaluru,dizziness,Mild
+2026-09-29 20:03:51,Glycomet,metformin,500 mg,26,Male,Kolkata,vomiting,Moderate
+2026-10-14 21:57:51,Azithral,azithromycin,500 mg,33,Female,Kolkata,vomiting,Moderate
+2026-09-05 09:38:51,Azithral,azithromycin,500 mg,43,Female,Lucknow,nausea,Mild
+2026-11-09 23:49:51,Glycomet,metformin,500 mg,50,Female,Chennai,diarrhoea,Severe
+2026-09-11 08:33:51,Amlong,amlodipine,5 mg,25,Male,Lucknow,palpitations,Mild
+2026-09-15 00:29:51,Voveran,diclofenac,50 mg,41,Male,Lucknow,fatigue,Mild
+2026-10-02 12:52:51,Montair,montelukast,10 mg,67,Male,Jaipur,headache,Mild
+2026-09-20 11:04:51,Ecosprin,aspirin,75 mg,5,Male,Patna,dizziness,Mild
+2026-11-06 20:02:51,Voveran,diclofenac,50 mg,16,Female,Patna,headache,Mild
+2026-10-03 23:20:51,Voveran,diclofenac,50 mg,47,Male,Delhi,rash,Mild
+2026-10-17 22:01:51,Pan 40,pantoprazole,40 mg,61,Female,Lucknow,nausea,Mild
+2026-11-26 05:15:51,Glycomet,metformin,500 mg,47,Female,Delhi,diarrhoea,Mild
+2026-11-15 13:52:51,Montair,montelukast,10 mg,15,Male,Mumbai,palpitations,Moderate
+2026-11-16 21:41:51,Montair,montelukast,10 mg,21,Male,Mumbai,palpitations,Mild
+2026-11-24 05:49:51,Telma,telmisartan,40 mg,50,Male,Chennai,diarrhoea,Moderate
+2026-09-18 03:37:51,Telma,telmisartan,40 mg,27,Female,Mumbai,fatigue,Mild
+2026-11-21 05:47:51,Montair,montelukast,10 mg,25,Male,Delhi,palpitations,Mild
+2026-11-05 23:06:51,Montair,montelukast,10 mg,41,Female,Delhi,fatigue,Mild
+2026-11-16 01:50:51,Pan 40,pantoprazole,40 mg,22,Male,Bengaluru,headache,Mild
+2026-12-04 01:28:51,Augmentin,amoxicillin,625 mg,39,Female,Kolkata,diarrhoea,Mild
+2026-11-30 19:52:51,Glycomet,metformin,500 mg,61,Male,Patna,alopecia,Mild
+2026-10-16 07:30:51,Azithral,azithromycin,500 mg,33,Male,Lucknow,abdominal pain,Moderate
+2026-10-28 12:16:51,Voveran,diclofenac,50 mg,50,Male,Mumbai,dizziness,Mild
+2026-11-20 18:25:51,Thyronorm,levothyroxine,50 mcg,34,Male,Jaipur,insomnia,Mild
+2026-09-26 09:07:51,Crocin,paracetamol,500 mg,22,Female,Mumbai,vomiting,Moderate
+2026-09-30 13:59:51,Augmentin,amoxicillin,625 mg,77,Female,Delhi,nausea,Mild
+2026-10-28 11:40:51,Thyronorm,levothyroxine,50 mcg,15,Female,Patna,fatigue,Mild
+2026-10-20 01:08:51,Augmentin,amoxicillin,625 mg,51,Male,Jaipur,nausea,Severe
+2026-09-25 22:19:51,Dolo 650,paracetamol,650 mg,86,Male,Chennai,vomiting,Mild
+2026-09-05 17:49:51,Thyronorm,levothyroxine,50 mcg,46,Male,Bengaluru,fatigue,Moderate
+2026-11-21 07:27:51,Voveran,diclofenac,50 mg,29,Female,Jaipur,dizziness,Moderate
+2026-11-17 20:41:51,Telma,telmisartan,40 mg,62,Female,Patna,cough,Moderate
+2026-11-15 01:44:51,Brufen,ibuprofen,400 mg,63,Male,Patna,abdominal pain,Mild
+2026-11-03 21:23:51,Amlong,amlodipine,5 mg,57,Male,Chennai,oedema peripheral,Moderate
+2026-11-20 23:00:51,Thyronorm,levothyroxine,50 mcg,21,Male,Lucknow,headache,Severe
+2026-10-23 17:48:51,Dolo 650,paracetamol,650 mg,67,Male,Mumbai,vomiting,Severe
+2026-11-01 15:03:51,Atorva,atorvastatin,10 mg,37,Female,Lucknow,diarrhoea,Mild
+2026-10-10 16:09:51,Pan 40,pantoprazole,40 mg,48,Male,Mumbai,dizziness,Severe
+2026-10-20 08:23:51,Telma,telmisartan,40 mg,5,Male,Mumbai,dizziness,Mild
+2026-10-25 09:50:51,Pan 40,pantoprazole,40 mg,49,Male,Chennai,dizziness,Moderate
+2026-10-26 08:08:51,Ecosprin,aspirin,75 mg,51,Female,Kolkata,vomiting,Moderate
+2026-11-30 03:38:51,Atorva,atorvastatin,10 mg,30,Female,Bengaluru,myalgia,Mild
+2026-09-22 21:07:51,Montair,montelukast,10 mg,27,Male,Chennai,nausea,Mild
+2026-10-13 12:43:51,Ciplox,ciprofloxacin,500 mg,50,Female,Lucknow,abdominal pain,Moderate
+2026-09-24 01:12:51,Ciplox,ciprofloxacin,500 mg,16,Female,Bengaluru,nausea,Mild
+2026-11-24 00:09:51,Telma,telmisartan,40 mg,55,Female,Lucknow,cough,Mild
+2026-09-30 08:38:51,Telma,telmisartan,40 mg,49,Male,Delhi,diarrhoea,Mild
+2026-11-23 13:31:51,Amlong,amlodipine,5 mg,37,Male,Chennai,dizziness,Mild
+2026-10-09 21:30:51,Brufen,ibuprofen,400 mg,25,Male,Lucknow,vomiting,Moderate
+2026-10-04 20:57:51,Crocin,paracetamol,500 mg,70,Male,Patna,pruritus,Moderate
+2026-11-06 05:54:51,Azithral,azithromycin,500 mg,45,Male,Mumbai,nausea,Mild
+2026-10-19 05:05:51,Azithral,azithromycin,500 mg,38,Female,Mumbai,vomiting,Mild
+2026-10-17 13:34:51,Telma,telmisartan,40 mg,67,Male,Patna,fatigue,Mild
+2026-11-30 17:12:51,Voveran,diclofenac,50 mg,5,Female,Mumbai,dizziness,Mild
+2026-12-02 09:12:51,Telma,telmisartan,40 mg,43,Female,Patna,cough,Moderate
+2026-11-09 16:35:51,Cetzine,cetirizine,10 mg,33,Male,Bengaluru,headache,Moderate
+2026-10-31 11:03:51,Thyronorm,levothyroxine,50 mcg,69,Male,Kolkata,insomnia,Mild
+2026-10-30 15:53:51,Montair,montelukast,10 mg,51,Female,Delhi,nausea,Mild
+2026-10-21 21:05:51,Dolo 650,paracetamol,650 mg,14,Female,Kolkata,pruritus,Mild
+2026-11-07 15:33:51,Ecosprin,aspirin,75 mg,58,Male,Bengaluru,abdominal pain,Mild
+2026-10-16 09:21:51,Montair,montelukast,10 mg,17,Female,Delhi,abdominal pain,Moderate
+2026-09-28 23:03:51,Dolo 650,paracetamol,650 mg,37,Female,Bengaluru,nausea,Mild
+2026-11-12 23:45:51,Telma,telmisartan,40 mg,13,Female,Kolkata,headache,Mild
+2026-09-19 03:40:51,Voveran,diclofenac,50 mg,24,Female,Lucknow,rash,Mild
+2026-09-11 16:05:51,Thyronorm,levothyroxine,50 mcg,47,Female,Chennai,insomnia,Mild
+2026-10-08 03:45:51,Voveran,diclofenac,50 mg,38,Female,Lucknow,rash,Mild
+2026-11-28 00:34:51,Thyronorm,levothyroxine,50 mcg,14,Male,Kolkata,insomnia,Moderate
+2026-10-18 15:34:51,Thyronorm,levothyroxine,50 mcg,56,Male,Mumbai,weight decreased,Moderate
+2026-10-24 07:22:51,Thyronorm,levothyroxine,50 mcg,42,Male,Delhi,headache,Mild
+2026-09-13 12:37:51,Thyronorm,levothyroxine,50 mcg,45,Male,Jaipur,insomnia,Mild
+2026-09-30 07:44:51,Cetzine,cetirizine,10 mg,23,Female,Mumbai,somnolence,Mild
+2026-10-29 18:25:51,Augmentin,amoxicillin,625 mg,57,Female,Kolkata,diarrhoea,Moderate
+2026-10-09 06:01:51,Ciplox,ciprofloxacin,500 mg,15,Female,Kolkata,diarrhoea,Mild
+2026-11-17 20:51:51,Montair,montelukast,10 mg,27,Female,Mumbai,palpitations,Moderate
+2026-09-10 22:45:51,Ecosprin,aspirin,75 mg,48,Male,Kolkata,fatigue,Mild
+2026-09-19 10:19:51,Pan 40,pantoprazole,40 mg,37,Female,Lucknow,dizziness,Mild
+2026-11-01 08:54:51,Azithral,azithromycin,500 mg,39,Male,Mumbai,nausea,Mild
+2026-10-02 23:23:51,Pan 40,pantoprazole,40 mg,57,Male,Mumbai,headache,Severe
+2026-10-29 10:15:51,Ciplox,ciprofloxacin,500 mg,27,Female,Kolkata,headache,Mild
+2026-09-15 10:41:51,Ciplox,ciprofloxacin,500 mg,62,Female,Bengaluru,dizziness,Mild
+2026-09-28 18:34:51,Ecosprin,aspirin,75 mg,33,Male,Lucknow,nausea,Moderate
+2026-10-13 08:36:51,Ciplox,ciprofloxacin,500 mg,49,Female,Delhi,dizziness,Severe
+2026-10-26 22:40:51,Ciplox,ciprofloxacin,500 mg,12,Male,Mumbai,nausea,Mild
+2026-09-13 11:19:51,Telma,telmisartan,40 mg,20,Female,Jaipur,fatigue,Mild
+2026-09-30 12:25:51,Dolo 650,paracetamol,650 mg,5,Male,Chennai,fatigue,Mild
+2026-10-07 04:56:51,Cetzine,cetirizine,10 mg,34,Male,Lucknow,nausea,Mild
+2026-09-26 12:50:51,Atorva,atorvastatin,10 mg,68,Female,Mumbai,headache,Moderate
+2026-11-11 10:22:51,Telma,telmisartan,40 mg,53,Male,Lucknow,cough,Moderate
+2026-09-15 06:03:51,Brufen,ibuprofen,400 mg,19,Male,Delhi,abdominal pain,Mild
+2026-10-02 18:35:51,Brufen,ibuprofen,400 mg,22,Female,Chennai,vomiting,Mild
+2026-11-13 08:40:51,Ecosprin,aspirin,75 mg,47,Male,Chennai,dizziness,Moderate
+2026-10-24 18:05:51,Ecosprin,aspirin,75 mg,45,Male,Delhi,rash,Severe
+2026-11-10 22:14:51,Augmentin,amoxicillin,625 mg,8,Male,Patna,pruritus,Mild
+2026-11-30 12:36:51,Augmentin,amoxicillin,625 mg,12,Male,Chennai,vomiting,Mild
+2026-09-09 11:04:51,Crocin,paracetamol,500 mg,49,Female,Jaipur,vomiting,Mild
+2026-11-20 12:14:51,Thyronorm,levothyroxine,50 mcg,37,Female,Bengaluru,dizziness,Mild
+2026-09-09 00:03:51,Ciplox,ciprofloxacin,500 mg,71,Female,Patna,abdominal pain,Mild
+2026-11-19 11:34:51,Montair,montelukast,10 mg,24,Female,Mumbai,palpitations,Mild
+2026-10-08 17:11:51,Cetzine,cetirizine,10 mg,32,Male,Bengaluru,somnolence,Moderate
+2026-11-01 07:26:51,Ciplox,ciprofloxacin,500 mg,31,Female,Delhi,nausea,Mild
+2026-10-20 15:39:51,Amlong,amlodipine,5 mg,25,Female,Patna,headache,Mild
+2026-11-15 00:53:51,Telma,telmisartan,40 mg,47,Female,Jaipur,dizziness,Mild
+2026-12-01 05:40:51,Azithral,azithromycin,500 mg,20,Male,Jaipur,abdominal pain,Mild
+2026-10-01 16:55:51,Ciplox,ciprofloxacin,500 mg,68,Male,Chennai,abdominal pain,Moderate
+2026-10-01 13:11:51,Glycomet,metformin,500 mg,40,Female,Jaipur,diarrhoea,Mild
+2026-10-02 16:09:51,Ciplox,ciprofloxacin,500 mg,58,Male,Lucknow,dizziness,Moderate
+2026-09-22 05:37:51,Atorva,atorvastatin,10 mg,41,Female,Mumbai,fatigue,Moderate
+2026-10-07 04:12:51,Atorva,atorvastatin,10 mg,25,Male,Chennai,fatigue,Mild
+2026-10-30 13:51:51,Ciplox,ciprofloxacin,500 mg,37,Male,Mumbai,headache,Moderate
+2026-10-20 23:12:51,Voveran,diclofenac,50 mg,25,Male,Delhi,rash,Mild
+2026-10-18 10:12:51,Azithral,azithromycin,500 mg,47,Male,Kolkata,headache,Mild
+2026-11-19 18:40:51,Augmentin,amoxicillin,625 mg,37,Female,Jaipur,nausea,Moderate
+2026-12-02 11:24:51,Montair,montelukast,10 mg,35,Male,Mumbai,palpitations,Moderate
+2026-10-06 14:29:51,Thyronorm,levothyroxine,50 mcg,51,Female,Lucknow,palpitations,Moderate
+2026-09-15 00:57:51,Dolo 650,paracetamol,650 mg,45,Female,Lucknow,rash,Moderate
+2026-11-22 06:44:51,Brufen,ibuprofen,400 mg,29,Female,Bengaluru,nausea,Mild
+2026-11-20 10:55:51,Pan 40,pantoprazole,40 mg,7,Female,Bengaluru,dizziness,Mild
+2026-11-11 20:12:51,Glycomet,metformin,500 mg,48,Female,Mumbai,alopecia,Mild
+2026-10-12 16:30:51,Glycomet,metformin,500 mg,52,Female,Mumbai,nausea,Severe
+2026-11-11 09:35:51,Montair,montelukast,10 mg,32,Male,Mumbai,palpitations,Severe
+2026-11-30 18:47:51,Voveran,diclofenac,50 mg,32,Male,Jaipur,abdominal pain,Mild
+2026-10-11 20:17:51,Azithral,azithromycin,500 mg,37,Female,Chennai,rash,Mild
+2026-09-15 01:52:51,Voveran,diclofenac,50 mg,52,Male,Delhi,nausea,Moderate
+2026-09-22 00:00:51,Crocin,paracetamol,500 mg,19,Female,Lucknow,nausea,Moderate
+2026-11-27 11:55:51,Cetzine,cetirizine,10 mg,33,Male,Patna,abdominal pain,Moderate
+2026-10-22 17:21:51,Pan 40,pantoprazole,40 mg,55,Male,Jaipur,nausea,Severe
+2026-11-02 00:13:51,Azithral,azithromycin,500 mg,34,Male,Delhi,vomiting,Mild
+2026-10-06 02:42:51,Voveran,diclofenac,50 mg,57,Female,Delhi,abdominal pain,Mild
+2026-11-15 00:53:51,Telma,telmisartan,40 mg,47,Female,Jaipur,diarrhoea,Mild
+2026-09-20 10:33:51,Cetzine,cetirizine,10 mg,63,Female,Delhi,headache,Mild
+2026-10-25 13:21:51,Montair,montelukast,10 mg,55,Female,Delhi,headache,Mild
+2026-10-19 15:31:51,Atorva,atorvastatin,10 mg,28,Male,Kolkata,myalgia,Mild
+2026-09-09 21:57:51,Pan 40,pantoprazole,40 mg,37,Male,Mumbai,abdominal pain,Severe
+2026-10-29 17:00:51,Pan 40,pantoprazole,40 mg,20,Male,Delhi,dizziness,Mild
+2026-11-30 09:09:51,Glycomet,metformin,500 mg,58,Female,Patna,alopecia,Mild
+2026-11-03 22:18:51,Ciplox,ciprofloxacin,500 mg,26,Female,Jaipur,diarrhoea,Mild
+2026-11-27 04:00:51,Atorva,atorvastatin,10 mg,43,Female,Jaipur,myalgia,Mild
+2026-11-24 05:41:51,Glycomet,metformin,500 mg,50,Female,Chennai,alopecia,Mild
+2026-09-22 05:06:51,Azithral,azithromycin,500 mg,32,Female,Chennai,diarrhoea,Mild
+2026-10-05 23:04:51,Augmentin,amoxicillin,625 mg,25,Female,Delhi,diarrhoea,Mild
+2026-12-02 16:04:51,Brufen,ibuprofen,400 mg,33,Female,Jaipur,dizziness,Mild
+2026-10-16 10:08:51,Thyronorm,levothyroxine,50 mcg,10,Female,Lucknow,fatigue,Moderate
+2026-09-21 16:40:51,Glycomet,metformin,500 mg,32,Female,Delhi,fatigue,Moderate
+2026-11-23 11:25:51,Telma,telmisartan,40 mg,41,Male,Lucknow,cough,Mild
+2026-10-28 10:03:51,Azithral,azithromycin,500 mg,25,Male,Delhi,abdominal pain,Mild
+2026-11-15 17:40:51,Ciplox,ciprofloxacin,500 mg,72,Female,Delhi,insomnia,Mild
+2026-09-19 19:08:51,Telma,telmisartan,40 mg,30,Male,Lucknow,headache,Mild
+2026-11-15 19:51:51,Amlong,amlodipine,5 mg,51,Male,Kolkata,fatigue,Mild
+2026-09-13 11:02:51,Montair,montelukast,10 mg,50,Female,Patna,headache,Mild
+2026-11-02 11:21:51,Azithral,azithromycin,500 mg,61,Male,Mumbai,nausea,Moderate
+2026-11-19 03:19:51,Montair,montelukast,10 mg,28,Male,Delhi,palpitations,Moderate
+2026-10-03 11:06:51,Augmentin,amoxicillin,625 mg,53,Male,Kolkata,vomiting,Mild
+2026-09-30 12:25:51,Dolo 650,paracetamol,650 mg,5,Male,Chennai,pruritus,Mild
+2026-09-23 07:22:51,Azithral,azithromycin,500 mg,43,Male,Chennai,nausea,Mild
+2026-10-10 12:29:51,Thyronorm,levothyroxine,50 mcg,33,Female,Lucknow,palpitations,Moderate
+2026-10-16 07:30:51,Azithral,azithromycin,500 mg,33,Male,Lucknow,rash,Moderate
+2026-10-02 12:52:51,Montair,montelukast,10 mg,67,Male,Jaipur,nausea,Mild
+2026-09-24 01:47:51,Montair,montelukast,10 mg,30,Male,Mumbai,fatigue,Mild
+2026-10-01 11:33:51,Ciplox,ciprofloxacin,500 mg,30,Male,Jaipur,headache,Severe
+2026-09-14 19:46:51,Ciplox,ciprofloxacin,500 mg,53,Female,Chennai,dizziness,Moderate
+2026-11-16 05:23:51,Thyronorm,levothyroxine,50 mcg,49,Male,Jaipur,weight decreased,Mild
+2026-09-28 19:04:51,Voveran,diclofenac,50 mg,37,Female,Chennai,headache,Mild
+2026-12-04 00:28:51,Glycomet,metformin,500 mg,62,Female,Delhi,alopecia,Moderate
+2026-09-30 07:08:51,Dolo 650,paracetamol,650 mg,40,Female,Jaipur,headache,Mild
+2026-10-20 19:36:51,Ecosprin,aspirin,75 mg,46,Male,Jaipur,vomiting,Moderate
+2026-11-09 23:49:51,Glycomet,metformin,500 mg,50,Female,Chennai,rash,Severe
+2026-09-09 02:43:51,Telma,telmisartan,40 mg,63,Female,Patna,headache,Moderate
+2026-09-18 09:24:51,Azithral,azithromycin,500 mg,57,Female,Jaipur,nausea,Moderate
+2026-11-28 07:41:51,Brufen,ibuprofen,400 mg,28,Female,Jaipur,vomiting,Mild
+2026-11-25 23:58:51,Brufen,ibuprofen,400 mg,51,Female,Bengaluru,headache,Mild
+2026-11-18 09:47:51,Montair,montelukast,10 mg,19,Female,Mumbai,palpitations,Mild
+2026-11-26 09:33:51,Montair,montelukast,10 mg,18,Female,Mumbai,palpitations,Severe
+2026-10-13 06:10:51,Telma,telmisartan,40 mg,39,Male,Kolkata,fatigue,Severe
+2026-09-09 04:25:51,Glycomet,metformin,500 mg,43,Female,Jaipur,nausea,Mild
+2026-11-14 04:01:51,Ecosprin,aspirin,75 mg,44,Male,Bengaluru,dizziness,Moderate
+2026-10-13 09:08:51,Thyronorm,levothyroxine,50 mcg,16,Male,Bengaluru,palpitations,Moderate
+2026-11-29 17:37:51,Thyronorm,levothyroxine,50 mcg,27,Male,Lucknow,palpitations,Mild
+2026-11-25 19:42:51,Montair,montelukast,10 mg,21,Female,Delhi,palpitations,Mild
+2026-10-26 08:08:51,Ecosprin,aspirin,75 mg,51,Female,Kolkata,abdominal pain,Moderate
+2026-11-06 10:01:51,Amlong,amlodipine,5 mg,20,Male,Bengaluru,dizziness,Mild
+2026-09-08 17:25:51,Ecosprin,aspirin,75 mg,65,Male,Bengaluru,nausea,Mild
+2026-09-21 08:27:51,Brufen,ibuprofen,400 mg,56,Male,Patna,vomiting,Mild
+2026-09-10 17:08:51,Ecosprin,aspirin,75 mg,67,Female,Jaipur,dizziness,Mild
+2026-10-22 18:41:51,Pan 40,pantoprazole,40 mg,51,Male,Lucknow,diarrhoea,Mild
+2026-12-01 03:58:51,Brufen,ibuprofen,400 mg,29,Female,Chennai,vomiting,Moderate
+2026-09-09 07:06:51,Pan 40,pantoprazole,40 mg,5,Male,Patna,diarrhoea,Mild
+2026-11-02 02:47:51,Montair,montelukast,10 mg,58,Female,Kolkata,headache,Mild
+2026-10-29 14:45:51,Montair,montelukast,10 mg,58,Male,Bengaluru,fatigue,Mild
+2026-10-25 21:06:51,Voveran,diclofenac,50 mg,81,Male,Patna,abdominal pain,Mild
+2026-11-18 15:49:51,Cetzine,cetirizine,10 mg,71,Female,Delhi,dry mouth,Moderate
+2026-11-08 03:05:51,Ecosprin,aspirin,75 mg,27,Female,Mumbai,abdominal pain,Mild
+2026-11-23 00:16:51,Thyronorm,levothyroxine,50 mcg,18,Female,Jaipur,fatigue,Mild
+2026-11-27 19:03:51,Telma,telmisartan,40 mg,46,Male,Patna,cough,Mild
+2026-11-13 21:12:51,Montair,montelukast,10 mg,19,Male,Delhi,palpitations,Mild
+2026-10-05 23:36:51,Glycomet,metformin,500 mg,56,Male,Delhi,rash,Moderate
+2026-10-30 12:09:51,Cetzine,cetirizine,10 mg,15,Female,Bengaluru,fatigue,Moderate
+2026-11-19 04:07:51,Amlong,amlodipine,5 mg,48,Male,Bengaluru,dizziness,Severe
+2026-11-19 19:50:51,Brufen,ibuprofen,400 mg,62,Female,Mumbai,nausea,Mild
+2026-11-26 04:14:51,Azithral,azithromycin,500 mg,24,Male,Mumbai,nausea,Mild
+2026-11-01 07:26:51,Ciplox,ciprofloxacin,500 mg,31,Female,Delhi,insomnia,Mild
+2026-11-30 14:21:51,Telma,telmisartan,40 mg,44,Male,Patna,nausea,Moderate
+2026-10-13 18:52:51,Augmentin,amoxicillin,625 mg,41,Male,Delhi,rash,Mild
+2026-09-09 21:57:51,Pan 40,pantoprazole,40 mg,37,Male,Mumbai,headache,Severe
+2026-09-21 05:45:51,Crocin,paracetamol,500 mg,50,Female,Jaipur,rash,Moderate
+2026-12-01 14:40:51,Glycomet,metformin,500 mg,54,Male,Delhi,abdominal pain,Moderate
+2026-10-15 18:17:51,Thyronorm,levothyroxine,50 mcg,68,Female,Jaipur,insomnia,Moderate
+2026-12-04 17:07:51,Dolo 650,paracetamol,650 mg,5,Female,Bengaluru,nausea,Mild
+2026-10-05 19:32:51,Dolo 650,paracetamol,650 mg,47,Male,Lucknow,headache,Mild
+2026-11-21 22:07:51,Thyronorm,levothyroxine,50 mcg,49,Female,Jaipur,palpitations,Mild
+2026-12-03 02:47:51,Montair,montelukast,10 mg,24,Male,Delhi,palpitations,Moderate
+2026-10-27 14:26:51,Cetzine,cetirizine,10 mg,35,Male,Patna,dizziness,Moderate
+2026-11-16 05:23:51,Thyronorm,levothyroxine,50 mcg,49,Male,Jaipur,headache,Mild
+2026-11-13 15:15:51,Augmentin,amoxicillin,625 mg,22,Female,Delhi,vomiting,Mild
+2026-11-13 03:50:51,Glycomet,metformin,500 mg,33,Male,Kolkata,nausea,Severe
+2026-09-12 04:02:51,Voveran,diclofenac,50 mg,41,Female,Jaipur,nausea,Severe
+2026-11-21 06:52:51,Azithral,azithromycin,500 mg,57,Female,Mumbai,diarrhoea,Mild
+2026-10-14 20:36:51,Augmentin,amoxicillin,625 mg,75,Male,Mumbai,fatigue,Mild
+2026-09-19 08:11:51,Azithral,azithromycin,500 mg,33,Male,Bengaluru,abdominal pain,Mild
+2026-10-21 01:59:51,Augmentin,amoxicillin,625 mg,25,Male,Patna,fatigue,Moderate
+2026-09-08 10:08:51,Ciplox,ciprofloxacin,500 mg,63,Male,Delhi,fatigue,Mild
+2026-10-28 00:38:51,Cetzine,cetirizine,10 mg,56,Male,Delhi,somnolence,Mild
+2026-11-15 17:40:51,Ciplox,ciprofloxacin,500 mg,72,Female,Delhi,diarrhoea,Mild
+2026-11-02 22:09:51,Pan 40,pantoprazole,40 mg,60,Male,Jaipur,diarrhoea,Mild
+2026-09-08 11:53:51,Azithral,azithromycin,500 mg,42,Male,Delhi,headache,Mild
+2026-11-06 00:55:51,Montair,montelukast,10 mg,49,Female,Kolkata,headache,Mild
+2026-10-03 15:18:51,Augmentin,amoxicillin,625 mg,42,Female,Kolkata,vomiting,Severe
+2026-11-22 01:02:51,Crocin,paracetamol,500 mg,37,Male,Lucknow,vomiting,Mild
+2026-11-29 17:37:51,Thyronorm,levothyroxine,50 mcg,27,Male,Lucknow,headache,Mild
+2026-11-12 11:53:51,Montair,montelukast,10 mg,32,Female,Mumbai,palpitations,Moderate
+2026-11-14 19:44:51,Montair,montelukast,10 mg,40,Male,Patna,diarrhoea,Mild
+2026-09-28 19:04:51,Voveran,diclofenac,50 mg,37,Female,Chennai,rash,Mild
+2026-11-22 06:44:51,Brufen,ibuprofen,400 mg,29,Female,Bengaluru,abdominal pain,Mild
+2026-09-11 08:33:51,Amlong,amlodipine,5 mg,25,Male,Lucknow,dizziness,Mild
+2026-11-01 13:20:51,Thyronorm,levothyroxine,50 mcg,52,Female,Mumbai,weight decreased,Mild
+2026-09-19 23:57:51,Crocin,paracetamol,500 mg,22,Female,Patna,nausea,Moderate
+2026-10-26 13:35:51,Glycomet,metformin,500 mg,23,Female,Delhi,nausea,Moderate
+2026-10-03 05:23:51,Brufen,ibuprofen,400 mg,5,Male,Lucknow,rash,Mild
+2026-10-05 23:36:51,Glycomet,metformin,500 mg,56,Male,Delhi,vomiting,Moderate
+2026-11-09 19:30:51,Thyronorm,levothyroxine,50 mcg,47,Female,Lucknow,fatigue,Severe
+2026-10-06 22:49:51,Ecosprin,aspirin,75 mg,5,Male,Bengaluru,vomiting,Moderate
