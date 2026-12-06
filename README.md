@@ -102,7 +102,7 @@ adr-monitor/
 
 **Linux / macOS:**
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Imprabal/adverse_drug_reaction_monitor.git
 cd adr-monitor
 python3 -m venv venv
 source venv/bin/activate
@@ -110,7 +110,7 @@ source venv/bin/activate
 
 **Windows (PowerShell):**
 ```powershell
-git clone <your-repo-url>
+git clone https://github.com/Imprabal/adverse_drug_reaction_monitor.git
 cd adr-monitor
 python -m venv venv
 venv\Scripts\activate
